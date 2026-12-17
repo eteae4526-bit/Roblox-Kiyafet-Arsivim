@@ -1,0 +1,734 @@
+Workspace	Workspace
+Model	Workspace/DB HR
+Model	Workspace/DB HR/KÄ±yafet
+Model	Workspace/DB HR/KÄ±yafet/Karekter
+Humanoid	Workspace/DB HR/KÄ±yafet/Karekter/Humanoid
+Animator	Workspace/DB HR/KÄ±yafet/Karekter/Humanoid/Animator
+BodyColors	Workspace/DB HR/KÄ±yafet/Karekter/Body Colors
+Pants	Workspace/DB HR/KÄ±yafet/Karekter/Pants
+Shirt	Workspace/DB HR/KÄ±yafet/Karekter/Shirt
+Part	Workspace/DB HR/KÄ±yafet/Karekter/Torso
+Part	Workspace/DB HR/KÄ±yafet/Karekter/Left Arm
+Part	Workspace/DB HR/KÄ±yafet/Karekter/Right Arm
+Part	Workspace/DB HR/KÄ±yafet/Karekter/Left Leg
+Part	Workspace/DB HR/KÄ±yafet/Karekter/Right Leg
+Part	Workspace/DB HR/KÄ±yafet/Karekter/HumanoidRootPart
+Part	Workspace/DB HR/KÄ±yafet/Karekter/Head
+SpecialMesh	Workspace/DB HR/KÄ±yafet/Karekter/Head/Mesh
+Decal	Workspace/DB HR/KÄ±yafet/Karekter/Head/face
+Model	Workspace/DB HR/KÄ±yafet/Kask
+UnionOperation	Workspace/DB HR/KÄ±yafet/Kask/Hair2
+UnionOperation	Workspace/DB HR/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/DB HR/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/DB HR/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/DB HR/KÄ±yafet/Kask/Union
+MeshPart	Workspace/DB HR/KÄ±yafet/Kask/Meshes/Cap_Circle.004 (1)
+MeshPart	Workspace/DB HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)
+Texture	Workspace/DB HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/DB HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/DB HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/DB HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/DB HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/DB HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+MeshPart	Workspace/DB HR/KÄ±yafet/Kask/Meshes/Cap_Plane.001 (1)
+MeshPart	Workspace/DB HR/KÄ±yafet/Kask/Meshes/Cap_Plane.002 (1)
+MeshPart	Workspace/DB HR/KÄ±yafet/Kask/Meshes/Cap_Plane.003 (1)
+MeshPart	Workspace/DB HR/KÄ±yafet/Kask/Meshes/Cap_Plane.005 (1)
+MeshPart	Workspace/DB HR/KÄ±yafet/Kask/Meshes/Cap_Plane.006
+Part	Workspace/DB HR/KÄ±yafet/Kask/Middle
+Weld	Workspace/DB HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Circle.004 (1)
+Weld	Workspace/DB HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane (1)
+Weld	Workspace/DB HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.001 (1)
+Weld	Workspace/DB HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.002 (1)
+Weld	Workspace/DB HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.005 (1)
+Weld	Workspace/DB HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.006
+SpecialMesh	Workspace/DB HR/KÄ±yafet/Kask/Middle/Mesh
+Model	Workspace/DB HR/KÄ±yafet DolabÄ±
+Folder	Workspace/DB HR/KÄ±yafet DolabÄ±/Folder
+UnionOperation	Workspace/DB HR/KÄ±yafet DolabÄ±/Folder/ParÃ§a
+UnionOperation	Workspace/DB HR/KÄ±yafet DolabÄ±/Folder/KapÄ±
+Script	Workspace/DB HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti
+ProximityPrompt	Workspace/DB HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/ProximityPrompt
+BillboardGui	Workspace/DB HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate
+Frame	Workspace/DB HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame
+TextLabel	Workspace/DB HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame/Name
+BoolValue	Workspace/DB HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu
+BrickColorValue	Workspace/DB HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu/TakÄ±mRengi
+UnionOperation	Workspace/DB HR/KÄ±yafet DolabÄ±/Folder/KapalÄ±
+UnionOperation	Workspace/DB HR/KÄ±yafet DolabÄ±/Folder/AÃ§Ä±k
+Model	Workspace/Model
+Model	Workspace/Model/DB MR
+Model	Workspace/Model/DB MR/KÄ±yafet
+Model	Workspace/Model/DB MR/KÄ±yafet/Karekter
+Humanoid	Workspace/Model/DB MR/KÄ±yafet/Karekter/Humanoid
+Animator	Workspace/Model/DB MR/KÄ±yafet/Karekter/Humanoid/Animator
+BodyColors	Workspace/Model/DB MR/KÄ±yafet/Karekter/Body Colors
+Pants	Workspace/Model/DB MR/KÄ±yafet/Karekter/Pants
+Shirt	Workspace/Model/DB MR/KÄ±yafet/Karekter/Shirt
+Part	Workspace/Model/DB MR/KÄ±yafet/Karekter/Torso
+Part	Workspace/Model/DB MR/KÄ±yafet/Karekter/Left Arm
+Part	Workspace/Model/DB MR/KÄ±yafet/Karekter/Right Arm
+Part	Workspace/Model/DB MR/KÄ±yafet/Karekter/Left Leg
+Part	Workspace/Model/DB MR/KÄ±yafet/Karekter/Right Leg
+Part	Workspace/Model/DB MR/KÄ±yafet/Karekter/HumanoidRootPart
+Part	Workspace/Model/DB MR/KÄ±yafet/Karekter/Head
+SpecialMesh	Workspace/Model/DB MR/KÄ±yafet/Karekter/Head/Mesh
+Decal	Workspace/Model/DB MR/KÄ±yafet/Karekter/Head/face
+Model	Workspace/Model/DB MR/KÄ±yafet/Kask
+UnionOperation	Workspace/Model/DB MR/KÄ±yafet/Kask/Hair2
+UnionOperation	Workspace/Model/DB MR/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/Model/DB MR/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/Model/DB MR/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/Model/DB MR/KÄ±yafet/Kask/Union
+MeshPart	Workspace/Model/DB MR/KÄ±yafet/Kask/Meshes/Cap_Circle.004 (1)
+MeshPart	Workspace/Model/DB MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)
+Texture	Workspace/Model/DB MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/Model/DB MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/Model/DB MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/Model/DB MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/Model/DB MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/Model/DB MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+MeshPart	Workspace/Model/DB MR/KÄ±yafet/Kask/Meshes/Cap_Plane.001 (1)
+MeshPart	Workspace/Model/DB MR/KÄ±yafet/Kask/Meshes/Cap_Plane.002 (1)
+MeshPart	Workspace/Model/DB MR/KÄ±yafet/Kask/Meshes/Cap_Plane.003 (1)
+MeshPart	Workspace/Model/DB MR/KÄ±yafet/Kask/Meshes/Cap_Plane.005 (1)
+MeshPart	Workspace/Model/DB MR/KÄ±yafet/Kask/Meshes/Cap_Plane.006
+Part	Workspace/Model/DB MR/KÄ±yafet/Kask/Middle
+Weld	Workspace/Model/DB MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Circle.004 (1)
+Weld	Workspace/Model/DB MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane (1)
+Weld	Workspace/Model/DB MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.001 (1)
+Weld	Workspace/Model/DB MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.002 (1)
+Weld	Workspace/Model/DB MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.005 (1)
+Weld	Workspace/Model/DB MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.006
+SpecialMesh	Workspace/Model/DB MR/KÄ±yafet/Kask/Middle/Mesh
+Model	Workspace/Model/DB MR/KÄ±yafet DolabÄ±
+Folder	Workspace/Model/DB MR/KÄ±yafet DolabÄ±/Folder
+UnionOperation	Workspace/Model/DB MR/KÄ±yafet DolabÄ±/Folder/ParÃ§a
+UnionOperation	Workspace/Model/DB MR/KÄ±yafet DolabÄ±/Folder/KapÄ±
+Script	Workspace/Model/DB MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti
+ProximityPrompt	Workspace/Model/DB MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/ProximityPrompt
+BillboardGui	Workspace/Model/DB MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate
+Frame	Workspace/Model/DB MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame
+TextLabel	Workspace/Model/DB MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame/Name
+BoolValue	Workspace/Model/DB MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu
+BrickColorValue	Workspace/Model/DB MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu/TakÄ±mRengi
+UnionOperation	Workspace/Model/DB MR/KÄ±yafet DolabÄ±/Folder/KapalÄ±
+UnionOperation	Workspace/Model/DB MR/KÄ±yafet DolabÄ±/Folder/AÃ§Ä±k
+Model	Workspace/DB LR
+Model	Workspace/DB LR/KÄ±yafet
+Model	Workspace/DB LR/KÄ±yafet/Karekter
+Humanoid	Workspace/DB LR/KÄ±yafet/Karekter/Humanoid
+Animator	Workspace/DB LR/KÄ±yafet/Karekter/Humanoid/Animator
+BodyColors	Workspace/DB LR/KÄ±yafet/Karekter/Body Colors
+Pants	Workspace/DB LR/KÄ±yafet/Karekter/Pants
+Shirt	Workspace/DB LR/KÄ±yafet/Karekter/Shirt
+Part	Workspace/DB LR/KÄ±yafet/Karekter/Torso
+Part	Workspace/DB LR/KÄ±yafet/Karekter/Left Arm
+Part	Workspace/DB LR/KÄ±yafet/Karekter/Right Arm
+Part	Workspace/DB LR/KÄ±yafet/Karekter/Left Leg
+Part	Workspace/DB LR/KÄ±yafet/Karekter/Right Leg
+Part	Workspace/DB LR/KÄ±yafet/Karekter/HumanoidRootPart
+Part	Workspace/DB LR/KÄ±yafet/Karekter/Head
+SpecialMesh	Workspace/DB LR/KÄ±yafet/Karekter/Head/Mesh
+Decal	Workspace/DB LR/KÄ±yafet/Karekter/Head/face
+Model	Workspace/DB LR/KÄ±yafet/Kask
+UnionOperation	Workspace/DB LR/KÄ±yafet/Kask/Hair2
+UnionOperation	Workspace/DB LR/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/DB LR/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/DB LR/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/DB LR/KÄ±yafet/Kask/Union
+MeshPart	Workspace/DB LR/KÄ±yafet/Kask/Meshes/Cap_Circle.004 (1)
+MeshPart	Workspace/DB LR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)
+Texture	Workspace/DB LR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/DB LR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/DB LR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/DB LR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/DB LR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/DB LR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+MeshPart	Workspace/DB LR/KÄ±yafet/Kask/Meshes/Cap_Plane.001 (1)
+MeshPart	Workspace/DB LR/KÄ±yafet/Kask/Meshes/Cap_Plane.002 (1)
+MeshPart	Workspace/DB LR/KÄ±yafet/Kask/Meshes/Cap_Plane.003 (1)
+MeshPart	Workspace/DB LR/KÄ±yafet/Kask/Meshes/Cap_Plane.005 (1)
+MeshPart	Workspace/DB LR/KÄ±yafet/Kask/Meshes/Cap_Plane.006
+Part	Workspace/DB LR/KÄ±yafet/Kask/Middle
+Weld	Workspace/DB LR/KÄ±yafet/Kask/Middle/Meshes/Cap_Circle.004 (1)
+Weld	Workspace/DB LR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane (1)
+Weld	Workspace/DB LR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.001 (1)
+Weld	Workspace/DB LR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.002 (1)
+Weld	Workspace/DB LR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.005 (1)
+Weld	Workspace/DB LR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.006
+SpecialMesh	Workspace/DB LR/KÄ±yafet/Kask/Middle/Mesh
+Model	Workspace/DB LR/KÄ±yafet DolabÄ±
+Folder	Workspace/DB LR/KÄ±yafet DolabÄ±/Folder
+UnionOperation	Workspace/DB LR/KÄ±yafet DolabÄ±/Folder/ParÃ§a
+UnionOperation	Workspace/DB LR/KÄ±yafet DolabÄ±/Folder/KapÄ±
+Script	Workspace/DB LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti
+ProximityPrompt	Workspace/DB LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/ProximityPrompt
+BillboardGui	Workspace/DB LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate
+Frame	Workspace/DB LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame
+TextLabel	Workspace/DB LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame/Name
+BoolValue	Workspace/DB LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu
+BrickColorValue	Workspace/DB LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu/TakÄ±mRengi
+UnionOperation	Workspace/DB LR/KÄ±yafet DolabÄ±/Folder/KapalÄ±
+UnionOperation	Workspace/DB LR/KÄ±yafet DolabÄ±/Folder/AÃ§Ä±k
+Model	Workspace/SM LR
+Model	Workspace/SM LR/KÄ±yafet DolabÄ±
+Folder	Workspace/SM LR/KÄ±yafet DolabÄ±/Folder
+UnionOperation	Workspace/SM LR/KÄ±yafet DolabÄ±/Folder/AÃ§Ä±k
+UnionOperation	Workspace/SM LR/KÄ±yafet DolabÄ±/Folder/KapalÄ±
+UnionOperation	Workspace/SM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±
+Script	Workspace/SM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti
+BoolValue	Workspace/SM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu
+BrickColorValue	Workspace/SM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu/TakÄ±mRengi
+BillboardGui	Workspace/SM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate
+Frame	Workspace/SM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame
+TextLabel	Workspace/SM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame/Name
+ProximityPrompt	Workspace/SM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/ProximityPrompt
+UnionOperation	Workspace/SM LR/KÄ±yafet DolabÄ±/Folder/ParÃ§a
+Model	Workspace/SM LR/KÄ±yafet
+Model	Workspace/SM LR/KÄ±yafet/Kol
+Part	Workspace/SM LR/KÄ±yafet/Kol/Part
+SurfaceGui	Workspace/SM LR/KÄ±yafet/Kol/Part/SurfaceGui
+TextLabel	Workspace/SM LR/KÄ±yafet/Kol/Part/SurfaceGui/TextLabel
+Part	Workspace/SM LR/KÄ±yafet/Kol/Part
+SurfaceGui	Workspace/SM LR/KÄ±yafet/Kol/Part/SurfaceGui
+TextLabel	Workspace/SM LR/KÄ±yafet/Kol/Part/SurfaceGui/TextLabel
+UnionOperation	Workspace/SM LR/KÄ±yafet/Kol/Part
+UnionOperation	Workspace/SM LR/KÄ±yafet/Kol/Part
+UnionOperation	Workspace/SM LR/KÄ±yafet/Kol/Part
+Part	Workspace/SM LR/KÄ±yafet/Kol/Middle
+Model	Workspace/SM LR/KÄ±yafet/Yelek
+Part	Workspace/SM LR/KÄ±yafet/Yelek/Middle
+MeshPart	Workspace/SM LR/KÄ±yafet/Yelek/SBS TV-102 PC
+Texture	Workspace/SM LR/KÄ±yafet/Yelek/SBS TV-102 PC/Texture
+Texture	Workspace/SM LR/KÄ±yafet/Yelek/SBS TV-102 PC/Texture
+Texture	Workspace/SM LR/KÄ±yafet/Yelek/SBS TV-102 PC/Texture
+Texture	Workspace/SM LR/KÄ±yafet/Yelek/SBS TV-102 PC/Texture
+Texture	Workspace/SM LR/KÄ±yafet/Yelek/SBS TV-102 PC/Texture
+Texture	Workspace/SM LR/KÄ±yafet/Yelek/SBS TV-102 PC/Texture
+Model	Workspace/SM LR/KÄ±yafet/Kask
+UnionOperation	Workspace/SM LR/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/SM LR/KÄ±yafet/Kask/Hair2
+MeshPart	Workspace/SM LR/KÄ±yafet/Kask/Beret
+Texture	Workspace/SM LR/KÄ±yafet/Kask/Beret/Texture
+Texture	Workspace/SM LR/KÄ±yafet/Kask/Beret/Texture
+Texture	Workspace/SM LR/KÄ±yafet/Kask/Beret/Texture
+Texture	Workspace/SM LR/KÄ±yafet/Kask/Beret/Texture
+Texture	Workspace/SM LR/KÄ±yafet/Kask/Beret/Texture
+Texture	Workspace/SM LR/KÄ±yafet/Kask/Beret/Texture
+Part	Workspace/SM LR/KÄ±yafet/Kask/Middle
+Model	Workspace/SM LR/KÄ±yafet/Karekter
+Pants	Workspace/SM LR/KÄ±yafet/Karekter/Pants
+Shirt	Workspace/SM LR/KÄ±yafet/Karekter/Shirt
+BodyColors	Workspace/SM LR/KÄ±yafet/Karekter/Body Colors
+Humanoid	Workspace/SM LR/KÄ±yafet/Karekter/Humanoid
+Animator	Workspace/SM LR/KÄ±yafet/Karekter/Humanoid/Animator
+Part	Workspace/SM LR/KÄ±yafet/Karekter/Head
+Decal	Workspace/SM LR/KÄ±yafet/Karekter/Head/face
+SpecialMesh	Workspace/SM LR/KÄ±yafet/Karekter/Head/Mesh
+Part	Workspace/SM LR/KÄ±yafet/Karekter/HumanoidRootPart
+Part	Workspace/SM LR/KÄ±yafet/Karekter/Right Leg
+Part	Workspace/SM LR/KÄ±yafet/Karekter/Left Leg
+Part	Workspace/SM LR/KÄ±yafet/Karekter/Right Arm
+Part	Workspace/SM LR/KÄ±yafet/Karekter/Left Arm
+Part	Workspace/SM LR/KÄ±yafet/Karekter/Torso
+Model	Workspace/SM MR
+Model	Workspace/SM MR/KÄ±yafet DolabÄ±
+Folder	Workspace/SM MR/KÄ±yafet DolabÄ±/Folder
+UnionOperation	Workspace/SM MR/KÄ±yafet DolabÄ±/Folder/AÃ§Ä±k
+UnionOperation	Workspace/SM MR/KÄ±yafet DolabÄ±/Folder/KapalÄ±
+UnionOperation	Workspace/SM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±
+Script	Workspace/SM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti
+BoolValue	Workspace/SM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu
+BrickColorValue	Workspace/SM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu/TakÄ±mRengi
+BillboardGui	Workspace/SM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate
+Frame	Workspace/SM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame
+TextLabel	Workspace/SM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame/Name
+ProximityPrompt	Workspace/SM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/ProximityPrompt
+UnionOperation	Workspace/SM MR/KÄ±yafet DolabÄ±/Folder/ParÃ§a
+Model	Workspace/SM MR/KÄ±yafet
+Model	Workspace/SM MR/KÄ±yafet/Kask
+UnionOperation	Workspace/SM MR/KÄ±yafet/Kask/Hair2
+UnionOperation	Workspace/SM MR/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/SM MR/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/SM MR/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/SM MR/KÄ±yafet/Kask/Union
+MeshPart	Workspace/SM MR/KÄ±yafet/Kask/Meshes/Cap_Circle.004 (1)
+MeshPart	Workspace/SM MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)
+Texture	Workspace/SM MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/SM MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/SM MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/SM MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/SM MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/SM MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+MeshPart	Workspace/SM MR/KÄ±yafet/Kask/Meshes/Cap_Plane.001 (1)
+MeshPart	Workspace/SM MR/KÄ±yafet/Kask/Meshes/Cap_Plane.002 (1)
+MeshPart	Workspace/SM MR/KÄ±yafet/Kask/Meshes/Cap_Plane.003 (1)
+MeshPart	Workspace/SM MR/KÄ±yafet/Kask/Meshes/Cap_Plane.005 (1)
+MeshPart	Workspace/SM MR/KÄ±yafet/Kask/Meshes/Cap_Plane.006
+Part	Workspace/SM MR/KÄ±yafet/Kask/Middle
+Weld	Workspace/SM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Circle.004 (1)
+Weld	Workspace/SM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane (1)
+Weld	Workspace/SM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.001 (1)
+Weld	Workspace/SM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.002 (1)
+Weld	Workspace/SM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.006
+SpecialMesh	Workspace/SM MR/KÄ±yafet/Kask/Middle/Mesh
+Weld	Workspace/SM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.005 (1)
+Model	Workspace/SM MR/KÄ±yafet/Kol
+Model	Workspace/SM MR/KÄ±yafet/Karekter
+Shirt	Workspace/SM MR/KÄ±yafet/Karekter/Shirt
+Pants	Workspace/SM MR/KÄ±yafet/Karekter/Pants
+BodyColors	Workspace/SM MR/KÄ±yafet/Karekter/Body Colors
+Humanoid	Workspace/SM MR/KÄ±yafet/Karekter/Humanoid
+Animator	Workspace/SM MR/KÄ±yafet/Karekter/Humanoid/Animator
+Part	Workspace/SM MR/KÄ±yafet/Karekter/Head
+Decal	Workspace/SM MR/KÄ±yafet/Karekter/Head/face
+SpecialMesh	Workspace/SM MR/KÄ±yafet/Karekter/Head/Mesh
+Part	Workspace/SM MR/KÄ±yafet/Karekter/HumanoidRootPart
+Part	Workspace/SM MR/KÄ±yafet/Karekter/Right Leg
+Part	Workspace/SM MR/KÄ±yafet/Karekter/Left Leg
+Part	Workspace/SM MR/KÄ±yafet/Karekter/Right Arm
+Part	Workspace/SM MR/KÄ±yafet/Karekter/Left Arm
+Part	Workspace/SM MR/KÄ±yafet/Karekter/Torso
+Model	Workspace/SM HR & HC
+Model	Workspace/SM HR & HC/KÄ±yafet DolabÄ±
+Folder	Workspace/SM HR & HC/KÄ±yafet DolabÄ±/Folder
+UnionOperation	Workspace/SM HR & HC/KÄ±yafet DolabÄ±/Folder/AÃ§Ä±k
+UnionOperation	Workspace/SM HR & HC/KÄ±yafet DolabÄ±/Folder/KapalÄ±
+UnionOperation	Workspace/SM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±
+Script	Workspace/SM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti
+BoolValue	Workspace/SM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu
+BrickColorValue	Workspace/SM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu/TakÄ±mRengi
+BillboardGui	Workspace/SM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate
+Frame	Workspace/SM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame
+TextLabel	Workspace/SM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame/Name
+ProximityPrompt	Workspace/SM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/ProximityPrompt
+UnionOperation	Workspace/SM HR & HC/KÄ±yafet DolabÄ±/Folder/ParÃ§a
+Model	Workspace/SM HR & HC/KÄ±yafet
+Model	Workspace/SM HR & HC/KÄ±yafet/Kask
+UnionOperation	Workspace/SM HR & HC/KÄ±yafet/Kask/Hair2
+UnionOperation	Workspace/SM HR & HC/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/SM HR & HC/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/SM HR & HC/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/SM HR & HC/KÄ±yafet/Kask/Union
+MeshPart	Workspace/SM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Circle.004 (1)
+MeshPart	Workspace/SM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane (1)
+Texture	Workspace/SM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/SM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/SM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/SM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/SM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/SM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+MeshPart	Workspace/SM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane.001 (1)
+MeshPart	Workspace/SM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane.002 (1)
+MeshPart	Workspace/SM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane.003 (1)
+MeshPart	Workspace/SM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane.005 (1)
+MeshPart	Workspace/SM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane.006
+Part	Workspace/SM HR & HC/KÄ±yafet/Kask/Middle
+Weld	Workspace/SM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Circle.004 (1)
+Weld	Workspace/SM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane (1)
+Weld	Workspace/SM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.001 (1)
+Weld	Workspace/SM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.002 (1)
+Weld	Workspace/SM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.005 (1)
+Weld	Workspace/SM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.006
+SpecialMesh	Workspace/SM HR & HC/KÄ±yafet/Kask/Middle/Mesh
+Model	Workspace/SM HR & HC/KÄ±yafet/Kol
+Model	Workspace/SM HR & HC/KÄ±yafet/Karekter
+Shirt	Workspace/SM HR & HC/KÄ±yafet/Karekter/Shirt
+Pants	Workspace/SM HR & HC/KÄ±yafet/Karekter/Pants
+BodyColors	Workspace/SM HR & HC/KÄ±yafet/Karekter/Body Colors
+Humanoid	Workspace/SM HR & HC/KÄ±yafet/Karekter/Humanoid
+Animator	Workspace/SM HR & HC/KÄ±yafet/Karekter/Humanoid/Animator
+Part	Workspace/SM HR & HC/KÄ±yafet/Karekter/Head
+Decal	Workspace/SM HR & HC/KÄ±yafet/Karekter/Head/face
+SpecialMesh	Workspace/SM HR & HC/KÄ±yafet/Karekter/Head/Mesh
+Part	Workspace/SM HR & HC/KÄ±yafet/Karekter/HumanoidRootPart
+Part	Workspace/SM HR & HC/KÄ±yafet/Karekter/Right Leg
+Part	Workspace/SM HR & HC/KÄ±yafet/Karekter/Left Leg
+Part	Workspace/SM HR & HC/KÄ±yafet/Karekter/Right Arm
+Part	Workspace/SM HR & HC/KÄ±yafet/Karekter/Left Arm
+Part	Workspace/SM HR & HC/KÄ±yafet/Karekter/Torso
+Model	Workspace/GM HR & HC
+Model	Workspace/GM HR & HC/KÄ±yafet
+Model	Workspace/GM HR & HC/KÄ±yafet/Karekter
+Humanoid	Workspace/GM HR & HC/KÄ±yafet/Karekter/Humanoid
+Animator	Workspace/GM HR & HC/KÄ±yafet/Karekter/Humanoid/Animator
+BodyColors	Workspace/GM HR & HC/KÄ±yafet/Karekter/Body Colors
+Pants	Workspace/GM HR & HC/KÄ±yafet/Karekter/Pants
+Shirt	Workspace/GM HR & HC/KÄ±yafet/Karekter/Shirt
+Part	Workspace/GM HR & HC/KÄ±yafet/Karekter/Torso
+Part	Workspace/GM HR & HC/KÄ±yafet/Karekter/Left Arm
+Part	Workspace/GM HR & HC/KÄ±yafet/Karekter/Right Arm
+Part	Workspace/GM HR & HC/KÄ±yafet/Karekter/Left Leg
+Part	Workspace/GM HR & HC/KÄ±yafet/Karekter/Right Leg
+Part	Workspace/GM HR & HC/KÄ±yafet/Karekter/HumanoidRootPart
+Part	Workspace/GM HR & HC/KÄ±yafet/Karekter/Head
+SpecialMesh	Workspace/GM HR & HC/KÄ±yafet/Karekter/Head/Mesh
+Decal	Workspace/GM HR & HC/KÄ±yafet/Karekter/Head/face
+Model	Workspace/GM HR & HC/KÄ±yafet/Kask
+UnionOperation	Workspace/GM HR & HC/KÄ±yafet/Kask/Hair2
+UnionOperation	Workspace/GM HR & HC/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/GM HR & HC/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/GM HR & HC/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/GM HR & HC/KÄ±yafet/Kask/Union
+MeshPart	Workspace/GM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Circle.004 (1)
+MeshPart	Workspace/GM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane (1)
+Texture	Workspace/GM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/GM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/GM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/GM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/GM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/GM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+MeshPart	Workspace/GM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane.001 (1)
+MeshPart	Workspace/GM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane.002 (1)
+MeshPart	Workspace/GM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane.003 (1)
+MeshPart	Workspace/GM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane.005 (1)
+MeshPart	Workspace/GM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane.006
+Part	Workspace/GM HR & HC/KÄ±yafet/Kask/Middle
+Weld	Workspace/GM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Circle.004 (1)
+Weld	Workspace/GM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane (1)
+Weld	Workspace/GM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.001 (1)
+Weld	Workspace/GM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.002 (1)
+Weld	Workspace/GM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.005 (1)
+Weld	Workspace/GM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.006
+SpecialMesh	Workspace/GM HR & HC/KÄ±yafet/Kask/Middle/Mesh
+Model	Workspace/GM HR & HC/KÄ±yafet/Yelek
+Part	Workspace/GM HR & HC/KÄ±yafet/Yelek/Middle
+UnionOperation	Workspace/GM HR & HC/KÄ±yafet/Yelek/Belt
+UnionOperation	Workspace/GM HR & HC/KÄ±yafet/Yelek/Sash
+UnionOperation	Workspace/GM HR & HC/KÄ±yafet/Yelek/Union
+UnionOperation	Workspace/GM HR & HC/KÄ±yafet/Yelek/Union
+UnionOperation	Workspace/GM HR & HC/KÄ±yafet/Yelek/Union
+Model	Workspace/GM HR & HC/KÄ±yafet/Ayak1
+UnionOperation	Workspace/GM HR & HC/KÄ±yafet/Ayak1/Boot1
+UnionOperation	Workspace/GM HR & HC/KÄ±yafet/Ayak1/Pants
+UnionOperation	Workspace/GM HR & HC/KÄ±yafet/Ayak1/Pouch
+UnionOperation	Workspace/GM HR & HC/KÄ±yafet/Ayak1/Pouch
+Part	Workspace/GM HR & HC/KÄ±yafet/Ayak1/Middle
+BlockMesh	Workspace/GM HR & HC/KÄ±yafet/Ayak1/Middle/Mesh
+Model	Workspace/GM HR & HC/KÄ±yafet/Ayak2
+UnionOperation	Workspace/GM HR & HC/KÄ±yafet/Ayak2/Boot2
+UnionOperation	Workspace/GM HR & HC/KÄ±yafet/Ayak2/Pants
+UnionOperation	Workspace/GM HR & HC/KÄ±yafet/Ayak2/Pouch
+UnionOperation	Workspace/GM HR & HC/KÄ±yafet/Ayak2/Pouch
+Part	Workspace/GM HR & HC/KÄ±yafet/Ayak2/Middle
+BlockMesh	Workspace/GM HR & HC/KÄ±yafet/Ayak2/Middle/Mesh
+Model	Workspace/GM HR & HC/KÄ±yafet DolabÄ±
+Folder	Workspace/GM HR & HC/KÄ±yafet DolabÄ±/Folder
+UnionOperation	Workspace/GM HR & HC/KÄ±yafet DolabÄ±/Folder/ParÃ§a
+UnionOperation	Workspace/GM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±
+Script	Workspace/GM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti
+ProximityPrompt	Workspace/GM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/ProximityPrompt
+BillboardGui	Workspace/GM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate
+Frame	Workspace/GM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame
+TextLabel	Workspace/GM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame/Name
+BoolValue	Workspace/GM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu
+BrickColorValue	Workspace/GM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu/TakÄ±mRengi
+UnionOperation	Workspace/GM HR & HC/KÄ±yafet DolabÄ±/Folder/KapalÄ±
+UnionOperation	Workspace/GM HR & HC/KÄ±yafet DolabÄ±/Folder/AÃ§Ä±k
+Model	Workspace/GM MR
+Model	Workspace/GM MR/KÄ±yafet
+Model	Workspace/GM MR/KÄ±yafet/Karekter
+Humanoid	Workspace/GM MR/KÄ±yafet/Karekter/Humanoid
+Animator	Workspace/GM MR/KÄ±yafet/Karekter/Humanoid/Animator
+BodyColors	Workspace/GM MR/KÄ±yafet/Karekter/Body Colors
+Pants	Workspace/GM MR/KÄ±yafet/Karekter/Pants
+Shirt	Workspace/GM MR/KÄ±yafet/Karekter/Shirt
+Part	Workspace/GM MR/KÄ±yafet/Karekter/Torso
+Part	Workspace/GM MR/KÄ±yafet/Karekter/Left Arm
+Part	Workspace/GM MR/KÄ±yafet/Karekter/Right Arm
+Part	Workspace/GM MR/KÄ±yafet/Karekter/Left Leg
+Part	Workspace/GM MR/KÄ±yafet/Karekter/Right Leg
+Part	Workspace/GM MR/KÄ±yafet/Karekter/HumanoidRootPart
+Part	Workspace/GM MR/KÄ±yafet/Karekter/Head
+SpecialMesh	Workspace/GM MR/KÄ±yafet/Karekter/Head/Mesh
+Decal	Workspace/GM MR/KÄ±yafet/Karekter/Head/face
+Model	Workspace/GM MR/KÄ±yafet/Kask
+UnionOperation	Workspace/GM MR/KÄ±yafet/Kask/Hair2
+UnionOperation	Workspace/GM MR/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/GM MR/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/GM MR/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/GM MR/KÄ±yafet/Kask/Union
+MeshPart	Workspace/GM MR/KÄ±yafet/Kask/Meshes/Cap_Circle.004 (1)
+MeshPart	Workspace/GM MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)
+Texture	Workspace/GM MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/GM MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/GM MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/GM MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/GM MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/GM MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+MeshPart	Workspace/GM MR/KÄ±yafet/Kask/Meshes/Cap_Plane.001 (1)
+MeshPart	Workspace/GM MR/KÄ±yafet/Kask/Meshes/Cap_Plane.002 (1)
+MeshPart	Workspace/GM MR/KÄ±yafet/Kask/Meshes/Cap_Plane.003 (1)
+MeshPart	Workspace/GM MR/KÄ±yafet/Kask/Meshes/Cap_Plane.005 (1)
+MeshPart	Workspace/GM MR/KÄ±yafet/Kask/Meshes/Cap_Plane.006
+Part	Workspace/GM MR/KÄ±yafet/Kask/Middle
+Weld	Workspace/GM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Circle.004 (1)
+Weld	Workspace/GM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane (1)
+Weld	Workspace/GM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.001 (1)
+Weld	Workspace/GM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.002 (1)
+Weld	Workspace/GM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.005 (1)
+Weld	Workspace/GM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.006
+SpecialMesh	Workspace/GM MR/KÄ±yafet/Kask/Middle/Mesh
+Model	Workspace/GM MR/KÄ±yafet/Yelek
+Part	Workspace/GM MR/KÄ±yafet/Yelek/Middle
+UnionOperation	Workspace/GM MR/KÄ±yafet/Yelek/Belt
+UnionOperation	Workspace/GM MR/KÄ±yafet/Yelek/Sash
+UnionOperation	Workspace/GM MR/KÄ±yafet/Yelek/Union
+UnionOperation	Workspace/GM MR/KÄ±yafet/Yelek/Union
+UnionOperation	Workspace/GM MR/KÄ±yafet/Yelek/Union
+Model	Workspace/GM MR/KÄ±yafet/Ayak1
+UnionOperation	Workspace/GM MR/KÄ±yafet/Ayak1/Boot1
+UnionOperation	Workspace/GM MR/KÄ±yafet/Ayak1/Pants
+UnionOperation	Workspace/GM MR/KÄ±yafet/Ayak1/Pouch
+UnionOperation	Workspace/GM MR/KÄ±yafet/Ayak1/Pouch
+Part	Workspace/GM MR/KÄ±yafet/Ayak1/Middle
+BlockMesh	Workspace/GM MR/KÄ±yafet/Ayak1/Middle/Mesh
+Model	Workspace/GM MR/KÄ±yafet/Ayak2
+UnionOperation	Workspace/GM MR/KÄ±yafet/Ayak2/Boot2
+UnionOperation	Workspace/GM MR/KÄ±yafet/Ayak2/Pants
+UnionOperation	Workspace/GM MR/KÄ±yafet/Ayak2/Pouch
+UnionOperation	Workspace/GM MR/KÄ±yafet/Ayak2/Pouch
+Part	Workspace/GM MR/KÄ±yafet/Ayak2/Middle
+BlockMesh	Workspace/GM MR/KÄ±yafet/Ayak2/Middle/Mesh
+Model	Workspace/GM MR/KÄ±yafet DolabÄ±
+Folder	Workspace/GM MR/KÄ±yafet DolabÄ±/Folder
+UnionOperation	Workspace/GM MR/KÄ±yafet DolabÄ±/Folder/ParÃ§a
+UnionOperation	Workspace/GM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±
+Script	Workspace/GM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti
+ProximityPrompt	Workspace/GM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/ProximityPrompt
+BillboardGui	Workspace/GM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate
+Frame	Workspace/GM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame
+TextLabel	Workspace/GM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame/Name
+BoolValue	Workspace/GM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu
+BrickColorValue	Workspace/GM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu/TakÄ±mRengi
+UnionOperation	Workspace/GM MR/KÄ±yafet DolabÄ±/Folder/KapalÄ±
+UnionOperation	Workspace/GM MR/KÄ±yafet DolabÄ±/Folder/AÃ§Ä±k
+Model	Workspace/GM LR
+Model	Workspace/GM LR/KÄ±yafet
+Model	Workspace/GM LR/KÄ±yafet/Karekter
+Humanoid	Workspace/GM LR/KÄ±yafet/Karekter/Humanoid
+Animator	Workspace/GM LR/KÄ±yafet/Karekter/Humanoid/Animator
+BodyColors	Workspace/GM LR/KÄ±yafet/Karekter/Body Colors
+Pants	Workspace/GM LR/KÄ±yafet/Karekter/Pants
+Shirt	Workspace/GM LR/KÄ±yafet/Karekter/Shirt
+Part	Workspace/GM LR/KÄ±yafet/Karekter/Torso
+Part	Workspace/GM LR/KÄ±yafet/Karekter/Left Arm
+Part	Workspace/GM LR/KÄ±yafet/Karekter/Right Arm
+Part	Workspace/GM LR/KÄ±yafet/Karekter/Left Leg
+Part	Workspace/GM LR/KÄ±yafet/Karekter/Right Leg
+Part	Workspace/GM LR/KÄ±yafet/Karekter/HumanoidRootPart
+Part	Workspace/GM LR/KÄ±yafet/Karekter/Head
+SpecialMesh	Workspace/GM LR/KÄ±yafet/Karekter/Head/Mesh
+Decal	Workspace/GM LR/KÄ±yafet/Karekter/Head/face
+Model	Workspace/GM LR/KÄ±yafet/Kask
+Part	Workspace/GM LR/KÄ±yafet/Kask/Middle
+UnionOperation	Workspace/GM LR/KÄ±yafet/Kask/Part
+UnionOperation	Workspace/GM LR/KÄ±yafet/Kask/Part
+UnionOperation	Workspace/GM LR/KÄ±yafet/Kask/Part
+Model	Workspace/GM LR/KÄ±yafet/Yelek
+Part	Workspace/GM LR/KÄ±yafet/Yelek/Middle
+UnionOperation	Workspace/GM LR/KÄ±yafet/Yelek/Belt
+UnionOperation	Workspace/GM LR/KÄ±yafet/Yelek/Sash
+UnionOperation	Workspace/GM LR/KÄ±yafet/Yelek/Union
+UnionOperation	Workspace/GM LR/KÄ±yafet/Yelek/Union
+UnionOperation	Workspace/GM LR/KÄ±yafet/Yelek/Union
+Model	Workspace/GM LR/KÄ±yafet/Ayak1
+UnionOperation	Workspace/GM LR/KÄ±yafet/Ayak1/Boot1
+UnionOperation	Workspace/GM LR/KÄ±yafet/Ayak1/Pants
+UnionOperation	Workspace/GM LR/KÄ±yafet/Ayak1/Pouch
+UnionOperation	Workspace/GM LR/KÄ±yafet/Ayak1/Pouch
+Part	Workspace/GM LR/KÄ±yafet/Ayak1/Middle
+BlockMesh	Workspace/GM LR/KÄ±yafet/Ayak1/Middle/Mesh
+Model	Workspace/GM LR/KÄ±yafet/Ayak2
+UnionOperation	Workspace/GM LR/KÄ±yafet/Ayak2/Boot2
+UnionOperation	Workspace/GM LR/KÄ±yafet/Ayak2/Pants
+UnionOperation	Workspace/GM LR/KÄ±yafet/Ayak2/Pouch
+UnionOperation	Workspace/GM LR/KÄ±yafet/Ayak2/Pouch
+Part	Workspace/GM LR/KÄ±yafet/Ayak2/Middle
+BlockMesh	Workspace/GM LR/KÄ±yafet/Ayak2/Middle/Mesh
+Model	Workspace/GM LR/KÄ±yafet DolabÄ±
+Folder	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder
+UnionOperation	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/ParÃ§a
+UnionOperation	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±
+Script	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti
+ProximityPrompt	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/ProximityPrompt
+BillboardGui	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate
+Frame	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame
+TextLabel	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame/Name
+BoolValue	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu
+BrickColorValue	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu/TakÄ±mRengi
+UnionOperation	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapalÄ±
+UnionOperation	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/AÃ§Ä±k
+Model	Workspace/DENETÄ°M HR
+Model	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±
+Folder	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder
+UnionOperation	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/AÃ§Ä±k
+UnionOperation	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapalÄ±
+UnionOperation	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±
+Script	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti
+BoolValue	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu
+BrickColorValue	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu/TakÄ±mRengi
+BillboardGui	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate
+Frame	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame
+TextLabel	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame/Name
+ProximityPrompt	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/ProximityPrompt
+UnionOperation	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/ParÃ§a
+Model	Workspace/DENETÄ°M HR/KÄ±yafet
+Model	Workspace/DENETÄ°M HR/KÄ±yafet/Kask
+UnionOperation	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Hair2
+UnionOperation	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Union
+MeshPart	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Circle.004 (1)
+MeshPart	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)
+Texture	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+MeshPart	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane.001 (1)
+MeshPart	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane.002 (1)
+MeshPart	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane.003 (1)
+MeshPart	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane.005 (1)
+MeshPart	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane.006
+Part	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle
+Weld	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Circle.004 (1)
+Weld	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane (1)
+Weld	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.001 (1)
+Weld	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.002 (1)
+Weld	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.005 (1)
+Weld	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.006
+SpecialMesh	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Mesh
+Model	Workspace/DENETÄ°M HR/KÄ±yafet/Kol
+Model	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter
+Shirt	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Shirt
+Pants	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Pants
+BodyColors	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Body Colors
+Humanoid	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Humanoid
+Animator	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Humanoid/Animator
+Part	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Head
+Decal	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Head/face
+SpecialMesh	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Head/Mesh
+Part	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/HumanoidRootPart
+Part	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Right Leg
+Part	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Left Leg
+Part	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Right Arm
+Part	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Left Arm
+Part	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Torso
+Model	Workspace/DENETÄ°M HR
+Model	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±
+Folder	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder
+UnionOperation	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/AÃ§Ä±k
+UnionOperation	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapalÄ±
+UnionOperation	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±
+Script	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti
+BoolValue	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu
+BrickColorValue	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu/TakÄ±mRengi
+BillboardGui	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate
+Frame	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame
+TextLabel	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame/Name
+ProximityPrompt	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/ProximityPrompt
+UnionOperation	Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/ParÃ§a
+Model	Workspace/DENETÄ°M HR/KÄ±yafet
+Model	Workspace/DENETÄ°M HR/KÄ±yafet/Kask
+UnionOperation	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Hair2
+UnionOperation	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Union
+UnionOperation	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Union
+MeshPart	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Circle.004 (1)
+MeshPart	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)
+Texture	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+Texture	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)/Texture
+MeshPart	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane.001 (1)
+MeshPart	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane.002 (1)
+MeshPart	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane.003 (1)
+MeshPart	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane.005 (1)
+MeshPart	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane.006
+Part	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle
+SpecialMesh	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Mesh
+Weld	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane (1)
+Weld	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.006
+Weld	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.005 (1)
+Weld	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.001 (1)
+Weld	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Circle.004 (1)
+Weld	Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.002 (1)
+Model	Workspace/DENETÄ°M HR/KÄ±yafet/Kol
+Model	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter
+Shirt	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Shirt
+Pants	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Pants
+BodyColors	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Body Colors
+Humanoid	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Humanoid
+Animator	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Humanoid/Animator
+Part	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Head
+Decal	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Head/face
+SpecialMesh	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Head/Mesh
+Part	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/HumanoidRootPart
+Part	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Right Leg
+Part	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Left Leg
+Part	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Right Arm
+Part	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Left Arm
+Part	Workspace/DENETÄ°M HR/KÄ±yafet/Karekter/Torso
+Model	Workspace/GM LR
+Model	Workspace/GM LR/KÄ±yafet
+Model	Workspace/GM LR/KÄ±yafet/Karekter
+Humanoid	Workspace/GM LR/KÄ±yafet/Karekter/Humanoid
+Animator	Workspace/GM LR/KÄ±yafet/Karekter/Humanoid/Animator
+BodyColors	Workspace/GM LR/KÄ±yafet/Karekter/Body Colors
+Pants	Workspace/GM LR/KÄ±yafet/Karekter/Pants
+Shirt	Workspace/GM LR/KÄ±yafet/Karekter/Shirt
+Part	Workspace/GM LR/KÄ±yafet/Karekter/Torso
+Part	Workspace/GM LR/KÄ±yafet/Karekter/Left Arm
+Part	Workspace/GM LR/KÄ±yafet/Karekter/Right Arm
+Part	Workspace/GM LR/KÄ±yafet/Karekter/Left Leg
+Part	Workspace/GM LR/KÄ±yafet/Karekter/Right Leg
+Part	Workspace/GM LR/KÄ±yafet/Karekter/HumanoidRootPart
+Part	Workspace/GM LR/KÄ±yafet/Karekter/Head
+SpecialMesh	Workspace/GM LR/KÄ±yafet/Karekter/Head/Mesh
+Decal	Workspace/GM LR/KÄ±yafet/Karekter/Head/face
+Model	Workspace/GM LR/KÄ±yafet/Kask
+Part	Workspace/GM LR/KÄ±yafet/Kask/Middle
+UnionOperation	Workspace/GM LR/KÄ±yafet/Kask/Part
+UnionOperation	Workspace/GM LR/KÄ±yafet/Kask/Part
+UnionOperation	Workspace/GM LR/KÄ±yafet/Kask/Part
+Model	Workspace/GM LR/KÄ±yafet/Yelek
+Part	Workspace/GM LR/KÄ±yafet/Yelek/Middle
+UnionOperation	Workspace/GM LR/KÄ±yafet/Yelek/Belt
+UnionOperation	Workspace/GM LR/KÄ±yafet/Yelek/Sash
+UnionOperation	Workspace/GM LR/KÄ±yafet/Yelek/Union
+UnionOperation	Workspace/GM LR/KÄ±yafet/Yelek/Union
+UnionOperation	Workspace/GM LR/KÄ±yafet/Yelek/Union
+Model	Workspace/GM LR/KÄ±yafet/Ayak1
+UnionOperation	Workspace/GM LR/KÄ±yafet/Ayak1/Boot1
+UnionOperation	Workspace/GM LR/KÄ±yafet/Ayak1/Pants
+UnionOperation	Workspace/GM LR/KÄ±yafet/Ayak1/Pouch
+UnionOperation	Workspace/GM LR/KÄ±yafet/Ayak1/Pouch
+Part	Workspace/GM LR/KÄ±yafet/Ayak1/Middle
+BlockMesh	Workspace/GM LR/KÄ±yafet/Ayak1/Middle/Mesh
+Model	Workspace/GM LR/KÄ±yafet/Ayak2
+UnionOperation	Workspace/GM LR/KÄ±yafet/Ayak2/Boot2
+UnionOperation	Workspace/GM LR/KÄ±yafet/Ayak2/Pants
+UnionOperation	Workspace/GM LR/KÄ±yafet/Ayak2/Pouch
+UnionOperation	Workspace/GM LR/KÄ±yafet/Ayak2/Pouch
+Part	Workspace/GM LR/KÄ±yafet/Ayak2/Middle
+BlockMesh	Workspace/GM LR/KÄ±yafet/Ayak2/Middle/Mesh
+Model	Workspace/GM LR/KÄ±yafet DolabÄ±
+Folder	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder
+UnionOperation	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/ParÃ§a
+UnionOperation	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±
+Script	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti
+ProximityPrompt	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/ProximityPrompt
+BillboardGui	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate
+Frame	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame
+TextLabel	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate/Frame/Name
+BoolValue	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu
+BrickColorValue	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/TakÄ±mDurumu/TakÄ±mRengi
+UnionOperation	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapalÄ±
+UnionOperation	Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/AÃ§Ä±k

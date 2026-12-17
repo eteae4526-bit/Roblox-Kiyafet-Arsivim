@@ -1,0 +1,1945 @@
+{
+ "file": "aktarilacak kiyafetler.rbxlx",
+ "items": 734,
+ "counts": {
+  "Workspace": 1,
+  "Model": 79,
+  "Humanoid": 12,
+  "Animator": 12,
+  "BodyColors": 12,
+  "Pants": 12,
+  "Shirt": 12,
+  "Part": 112,
+  "SpecialMesh": 21,
+  "Decal": 12,
+  "UnionOperation": 156,
+  "MeshPart": 65,
+  "Texture": 66,
+  "Weld": 54,
+  "Folder": 12,
+  "Script": 12,
+  "ProximityPrompt": 12,
+  "BillboardGui": 12,
+  "Frame": 12,
+  "TextLabel": 14,
+  "BoolValue": 12,
+  "BrickColorValue": 12,
+  "SurfaceGui": 2,
+  "BlockMesh": 8
+ },
+ "light_mode": false,
+ "groups": [
+  {
+   "name": "DB HR",
+   "path": "Workspace/DB HR",
+   "class": "Model",
+   "kind": "kiyafet",
+   "kind_reason": "script kaynagi Shirt/Pants iceriyor",
+   "stats": {
+    "desc": 57,
+    "parts": 24,
+    "meshes": 7,
+    "scripts": 1,
+    "scripts_ok": 1,
+    "scripts_stub": 0,
+    "lines": 69,
+    "joints": 6,
+    "forces": 0,
+    "remotes": 0,
+    "sounds": 0,
+    "guis": 1,
+    "particles": 0,
+    "prompts": 1,
+    "seats": 0,
+    "values": 1
+   }
+  },
+  {
+   "name": "Model",
+   "path": "Workspace/Model",
+   "class": "Model",
+   "kind": "kiyafet",
+   "kind_reason": "script kaynagi Shirt/Pants iceriyor",
+   "stats": {
+    "desc": 58,
+    "parts": 24,
+    "meshes": 7,
+    "scripts": 1,
+    "scripts_ok": 1,
+    "scripts_stub": 0,
+    "lines": 69,
+    "joints": 6,
+    "forces": 0,
+    "remotes": 0,
+    "sounds": 0,
+    "guis": 1,
+    "particles": 0,
+    "prompts": 1,
+    "seats": 0,
+    "values": 1
+   }
+  },
+  {
+   "name": "DB LR",
+   "path": "Workspace/DB LR",
+   "class": "Model",
+   "kind": "kiyafet",
+   "kind_reason": "script kaynagi Shirt/Pants iceriyor",
+   "stats": {
+    "desc": 57,
+    "parts": 24,
+    "meshes": 7,
+    "scripts": 1,
+    "scripts_ok": 1,
+    "scripts_stub": 0,
+    "lines": 69,
+    "joints": 6,
+    "forces": 0,
+    "remotes": 0,
+    "sounds": 0,
+    "guis": 1,
+    "particles": 0,
+    "prompts": 1,
+    "seats": 0,
+    "values": 1
+   }
+  },
+  {
+   "name": "SM LR",
+   "path": "Workspace/SM LR",
+   "class": "Model",
+   "kind": "kiyafet",
+   "kind_reason": "script kaynagi Shirt/Pants iceriyor",
+   "stats": {
+    "desc": 61,
+    "parts": 23,
+    "meshes": 2,
+    "scripts": 1,
+    "scripts_ok": 1,
+    "scripts_stub": 0,
+    "lines": 75,
+    "joints": 0,
+    "forces": 0,
+    "remotes": 0,
+    "sounds": 0,
+    "guis": 3,
+    "particles": 0,
+    "prompts": 1,
+    "seats": 0,
+    "values": 1
+   }
+  },
+  {
+   "name": "SM MR",
+   "path": "Workspace/SM MR",
+   "class": "Model",
+   "kind": "kiyafet",
+   "kind_reason": "script kaynagi Shirt/Pants iceriyor",
+   "stats": {
+    "desc": 58,
+    "parts": 24,
+    "meshes": 7,
+    "scripts": 1,
+    "scripts_ok": 1,
+    "scripts_stub": 0,
+    "lines": 72,
+    "joints": 6,
+    "forces": 0,
+    "remotes": 0,
+    "sounds": 0,
+    "guis": 1,
+    "particles": 0,
+    "prompts": 1,
+    "seats": 0,
+    "values": 1
+   }
+  },
+  {
+   "name": "SM HR & HC",
+   "path": "Workspace/SM HR & HC",
+   "class": "Model",
+   "kind": "kiyafet",
+   "kind_reason": "script kaynagi Shirt/Pants iceriyor",
+   "stats": {
+    "desc": 58,
+    "parts": 24,
+    "meshes": 7,
+    "scripts": 1,
+    "scripts_ok": 1,
+    "scripts_stub": 0,
+    "lines": 72,
+    "joints": 6,
+    "forces": 0,
+    "remotes": 0,
+    "sounds": 0,
+    "guis": 1,
+    "particles": 0,
+    "prompts": 1,
+    "seats": 0,
+    "values": 1
+   }
+  },
+  {
+   "name": "GM HR & HC",
+   "path": "Workspace/GM HR & HC",
+   "class": "Model",
+   "kind": "kiyafet",
+   "kind_reason": "script kaynagi Shirt/Pants iceriyor",
+   "stats": {
+    "desc": 78,
+    "parts": 40,
+    "meshes": 7,
+    "scripts": 1,
+    "scripts_ok": 1,
+    "scripts_stub": 0,
+    "lines": 78,
+    "joints": 6,
+    "forces": 0,
+    "remotes": 0,
+    "sounds": 0,
+    "guis": 1,
+    "particles": 0,
+    "prompts": 1,
+    "seats": 0,
+    "values": 1
+   }
+  },
+  {
+   "name": "GM MR",
+   "path": "Workspace/GM MR",
+   "class": "Model",
+   "kind": "kiyafet",
+   "kind_reason": "script kaynagi Shirt/Pants iceriyor",
+   "stats": {
+    "desc": 78,
+    "parts": 40,
+    "meshes": 7,
+    "scripts": 1,
+    "scripts_ok": 1,
+    "scripts_stub": 0,
+    "lines": 78,
+    "joints": 6,
+    "forces": 0,
+    "remotes": 0,
+    "sounds": 0,
+    "guis": 1,
+    "particles": 0,
+    "prompts": 1,
+    "seats": 0,
+    "values": 1
+   }
+  },
+  {
+   "name": "GM LR",
+   "path": "Workspace/GM LR",
+   "class": "Model",
+   "kind": "kiyafet",
+   "kind_reason": "script kaynagi Shirt/Pants iceriyor",
+   "stats": {
+    "desc": 56,
+    "parts": 31,
+    "meshes": 0,
+    "scripts": 1,
+    "scripts_ok": 1,
+    "scripts_stub": 0,
+    "lines": 78,
+    "joints": 0,
+    "forces": 0,
+    "remotes": 0,
+    "sounds": 0,
+    "guis": 1,
+    "particles": 0,
+    "prompts": 1,
+    "seats": 0,
+    "values": 1
+   }
+  },
+  {
+   "name": "DENETÄ°M HR",
+   "path": "Workspace/DENETÄ°M HR",
+   "class": "Model",
+   "kind": "kiyafet",
+   "kind_reason": "script kaynagi Shirt/Pants iceriyor",
+   "stats": {
+    "desc": 58,
+    "parts": 24,
+    "meshes": 7,
+    "scripts": 1,
+    "scripts_ok": 1,
+    "scripts_stub": 0,
+    "lines": 72,
+    "joints": 6,
+    "forces": 0,
+    "remotes": 0,
+    "sounds": 0,
+    "guis": 1,
+    "particles": 0,
+    "prompts": 1,
+    "seats": 0,
+    "values": 1
+   }
+  },
+  {
+   "name": "DENETÄ°M HR",
+   "path": "Workspace/DENETÄ°M HR",
+   "class": "Model",
+   "kind": "kiyafet",
+   "kind_reason": "script kaynagi Shirt/Pants iceriyor",
+   "stats": {
+    "desc": 58,
+    "parts": 24,
+    "meshes": 7,
+    "scripts": 1,
+    "scripts_ok": 1,
+    "scripts_stub": 0,
+    "lines": 72,
+    "joints": 6,
+    "forces": 0,
+    "remotes": 0,
+    "sounds": 0,
+    "guis": 1,
+    "particles": 0,
+    "prompts": 1,
+    "seats": 0,
+    "values": 1
+   }
+  },
+  {
+   "name": "GM LR",
+   "path": "Workspace/GM LR",
+   "class": "Model",
+   "kind": "kiyafet",
+   "kind_reason": "script kaynagi Shirt/Pants iceriyor",
+   "stats": {
+    "desc": 56,
+    "parts": 31,
+    "meshes": 0,
+    "scripts": 1,
+    "scripts_ok": 1,
+    "scripts_stub": 0,
+    "lines": 78,
+    "joints": 0,
+    "forces": 0,
+    "remotes": 0,
+    "sounds": 0,
+    "guis": 1,
+    "particles": 0,
+    "prompts": 1,
+    "seats": 0,
+    "values": 1
+   }
+  }
+ ],
+ "scripts": [
+  {
+   "path": "Workspace/DB HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "class": "Script",
+   "lines": 69,
+   "status": "ok",
+   "status_note": "",
+   "role": "Etkileşim / prompt (sunucu)",
+   "comment": "",
+   "first": "local frame = script.Parent",
+   "services": [
+    "TweenService"
+   ],
+   "deps": [
+    "Açık",
+    "Kapalı",
+    "KıyafetModule",
+    "ProximityPrompt"
+   ],
+   "functions": [],
+   "constants": [
+    {
+     "name": "debounce",
+     "value": "true",
+     "line": 3
+    }
+   ],
+   "requires": [
+    {
+     "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+     "line": 10,
+     "target": "çözülemedi",
+     "resolved": false,
+     "note": "çözülemedi"
+    }
+   ],
+   "events": [
+    "Connect",
+    "Triggered"
+   ],
+   "loops": 0,
+   "infinite_loops": 0,
+   "per_frame": [],
+   "connects": [
+    "ProximityPrompt.Triggered"
+   ],
+   "deprecated": [
+    {
+     "label": "wait()",
+     "count": 6
+    }
+   ],
+   "suspicious": [],
+   "checks": [
+    "Character"
+   ],
+   "ops": [],
+   "assets": []
+  },
+  {
+   "path": "Workspace/DB LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "class": "Script",
+   "lines": 69,
+   "status": "ok",
+   "status_note": "",
+   "role": "Etkileşim / prompt (sunucu)",
+   "comment": "",
+   "first": "local frame = script.Parent",
+   "services": [
+    "TweenService"
+   ],
+   "deps": [
+    "Açık",
+    "Kapalı",
+    "KıyafetModule",
+    "ProximityPrompt"
+   ],
+   "functions": [],
+   "constants": [
+    {
+     "name": "debounce",
+     "value": "true",
+     "line": 3
+    }
+   ],
+   "requires": [
+    {
+     "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+     "line": 10,
+     "target": "çözülemedi",
+     "resolved": false,
+     "note": "çözülemedi"
+    }
+   ],
+   "events": [
+    "Connect",
+    "Triggered"
+   ],
+   "loops": 0,
+   "infinite_loops": 0,
+   "per_frame": [],
+   "connects": [
+    "ProximityPrompt.Triggered"
+   ],
+   "deprecated": [
+    {
+     "label": "wait()",
+     "count": 6
+    }
+   ],
+   "suspicious": [],
+   "checks": [
+    "Character"
+   ],
+   "ops": [],
+   "assets": []
+  },
+  {
+   "path": "Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "class": "Script",
+   "lines": 72,
+   "status": "ok",
+   "status_note": "",
+   "role": "Etkileşim / prompt (sunucu)",
+   "comment": "",
+   "first": "local frame = script.Parent",
+   "services": [
+    "TweenService"
+   ],
+   "deps": [
+    "Açık",
+    "Kapalı",
+    "KıyafetModule",
+    "ProximityPrompt"
+   ],
+   "functions": [],
+   "constants": [
+    {
+     "name": "debounce",
+     "value": "true",
+     "line": 3
+    }
+   ],
+   "requires": [
+    {
+     "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+     "line": 10,
+     "target": "çözülemedi",
+     "resolved": false,
+     "note": "çözülemedi"
+    }
+   ],
+   "events": [
+    "Connect",
+    "Triggered"
+   ],
+   "loops": 0,
+   "infinite_loops": 0,
+   "per_frame": [],
+   "connects": [
+    "ProximityPrompt.Triggered"
+   ],
+   "deprecated": [
+    {
+     "label": "wait()",
+     "count": 6
+    }
+   ],
+   "suspicious": [],
+   "checks": [
+    "Character"
+   ],
+   "ops": [],
+   "assets": []
+  },
+  {
+   "path": "Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "class": "Script",
+   "lines": 72,
+   "status": "ok",
+   "status_note": "",
+   "role": "Etkileşim / prompt (sunucu)",
+   "comment": "",
+   "first": "local frame = script.Parent",
+   "services": [
+    "TweenService"
+   ],
+   "deps": [
+    "Açık",
+    "Kapalı",
+    "KıyafetModule",
+    "ProximityPrompt"
+   ],
+   "functions": [],
+   "constants": [
+    {
+     "name": "debounce",
+     "value": "true",
+     "line": 3
+    }
+   ],
+   "requires": [
+    {
+     "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+     "line": 10,
+     "target": "çözülemedi",
+     "resolved": false,
+     "note": "çözülemedi"
+    }
+   ],
+   "events": [
+    "Connect",
+    "Triggered"
+   ],
+   "loops": 0,
+   "infinite_loops": 0,
+   "per_frame": [],
+   "connects": [
+    "ProximityPrompt.Triggered"
+   ],
+   "deprecated": [
+    {
+     "label": "wait()",
+     "count": 6
+    }
+   ],
+   "suspicious": [],
+   "checks": [
+    "Character"
+   ],
+   "ops": [],
+   "assets": []
+  },
+  {
+   "path": "Workspace/GM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "class": "Script",
+   "lines": 78,
+   "status": "ok",
+   "status_note": "",
+   "role": "Etkileşim / prompt (sunucu)",
+   "comment": "",
+   "first": "local frame = script.Parent",
+   "services": [
+    "TweenService"
+   ],
+   "deps": [
+    "Açık",
+    "Kapalı",
+    "KıyafetModule",
+    "ProximityPrompt"
+   ],
+   "functions": [],
+   "constants": [
+    {
+     "name": "debounce",
+     "value": "true",
+     "line": 3
+    }
+   ],
+   "requires": [
+    {
+     "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+     "line": 10,
+     "target": "çözülemedi",
+     "resolved": false,
+     "note": "çözülemedi"
+    }
+   ],
+   "events": [
+    "Connect",
+    "Triggered"
+   ],
+   "loops": 0,
+   "infinite_loops": 0,
+   "per_frame": [],
+   "connects": [
+    "ProximityPrompt.Triggered"
+   ],
+   "deprecated": [
+    {
+     "label": "wait()",
+     "count": 6
+    }
+   ],
+   "suspicious": [],
+   "checks": [
+    "Character"
+   ],
+   "ops": [],
+   "assets": []
+  },
+  {
+   "path": "Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "class": "Script",
+   "lines": 78,
+   "status": "ok",
+   "status_note": "",
+   "role": "Etkileşim / prompt (sunucu)",
+   "comment": "",
+   "first": "local frame = script.Parent",
+   "services": [
+    "TweenService"
+   ],
+   "deps": [
+    "Açık",
+    "Kapalı",
+    "KıyafetModule",
+    "ProximityPrompt"
+   ],
+   "functions": [],
+   "constants": [
+    {
+     "name": "debounce",
+     "value": "true",
+     "line": 3
+    }
+   ],
+   "requires": [
+    {
+     "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+     "line": 10,
+     "target": "çözülemedi",
+     "resolved": false,
+     "note": "çözülemedi"
+    }
+   ],
+   "events": [
+    "Connect",
+    "Triggered"
+   ],
+   "loops": 0,
+   "infinite_loops": 0,
+   "per_frame": [],
+   "connects": [
+    "ProximityPrompt.Triggered"
+   ],
+   "deprecated": [
+    {
+     "label": "wait()",
+     "count": 6
+    }
+   ],
+   "suspicious": [],
+   "checks": [
+    "Character"
+   ],
+   "ops": [],
+   "assets": []
+  },
+  {
+   "path": "Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "class": "Script",
+   "lines": 78,
+   "status": "ok",
+   "status_note": "",
+   "role": "Etkileşim / prompt (sunucu)",
+   "comment": "",
+   "first": "local frame = script.Parent",
+   "services": [
+    "TweenService"
+   ],
+   "deps": [
+    "Açık",
+    "Kapalı",
+    "KıyafetModule",
+    "ProximityPrompt"
+   ],
+   "functions": [],
+   "constants": [
+    {
+     "name": "debounce",
+     "value": "true",
+     "line": 3
+    }
+   ],
+   "requires": [
+    {
+     "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+     "line": 10,
+     "target": "çözülemedi",
+     "resolved": false,
+     "note": "çözülemedi"
+    }
+   ],
+   "events": [
+    "Connect",
+    "Triggered"
+   ],
+   "loops": 0,
+   "infinite_loops": 0,
+   "per_frame": [],
+   "connects": [
+    "ProximityPrompt.Triggered"
+   ],
+   "deprecated": [
+    {
+     "label": "wait()",
+     "count": 6
+    }
+   ],
+   "suspicious": [],
+   "checks": [
+    "Character"
+   ],
+   "ops": [],
+   "assets": []
+  },
+  {
+   "path": "Workspace/GM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "class": "Script",
+   "lines": 78,
+   "status": "ok",
+   "status_note": "",
+   "role": "Etkileşim / prompt (sunucu)",
+   "comment": "",
+   "first": "local frame = script.Parent",
+   "services": [
+    "TweenService"
+   ],
+   "deps": [
+    "Açık",
+    "Kapalı",
+    "KıyafetModule",
+    "ProximityPrompt"
+   ],
+   "functions": [],
+   "constants": [
+    {
+     "name": "debounce",
+     "value": "true",
+     "line": 3
+    }
+   ],
+   "requires": [
+    {
+     "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+     "line": 10,
+     "target": "çözülemedi",
+     "resolved": false,
+     "note": "çözülemedi"
+    }
+   ],
+   "events": [
+    "Connect",
+    "Triggered"
+   ],
+   "loops": 0,
+   "infinite_loops": 0,
+   "per_frame": [],
+   "connects": [
+    "ProximityPrompt.Triggered"
+   ],
+   "deprecated": [
+    {
+     "label": "wait()",
+     "count": 6
+    }
+   ],
+   "suspicious": [],
+   "checks": [
+    "Character"
+   ],
+   "ops": [],
+   "assets": []
+  },
+  {
+   "path": "Workspace/Model/DB MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "class": "Script",
+   "lines": 69,
+   "status": "ok",
+   "status_note": "",
+   "role": "Etkileşim / prompt (sunucu)",
+   "comment": "",
+   "first": "local frame = script.Parent",
+   "services": [
+    "TweenService"
+   ],
+   "deps": [
+    "Açık",
+    "Kapalı",
+    "KıyafetModule",
+    "ProximityPrompt"
+   ],
+   "functions": [],
+   "constants": [
+    {
+     "name": "debounce",
+     "value": "true",
+     "line": 3
+    }
+   ],
+   "requires": [
+    {
+     "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+     "line": 10,
+     "target": "çözülemedi",
+     "resolved": false,
+     "note": "çözülemedi"
+    }
+   ],
+   "events": [
+    "Connect",
+    "Triggered"
+   ],
+   "loops": 0,
+   "infinite_loops": 0,
+   "per_frame": [],
+   "connects": [
+    "ProximityPrompt.Triggered"
+   ],
+   "deprecated": [
+    {
+     "label": "wait()",
+     "count": 6
+    }
+   ],
+   "suspicious": [],
+   "checks": [
+    "Character"
+   ],
+   "ops": [],
+   "assets": []
+  },
+  {
+   "path": "Workspace/SM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "class": "Script",
+   "lines": 72,
+   "status": "ok",
+   "status_note": "",
+   "role": "Etkileşim / prompt (sunucu)",
+   "comment": "",
+   "first": "local frame = script.Parent",
+   "services": [
+    "TweenService"
+   ],
+   "deps": [
+    "Açık",
+    "Kapalı",
+    "KıyafetModule",
+    "ProximityPrompt"
+   ],
+   "functions": [],
+   "constants": [
+    {
+     "name": "debounce",
+     "value": "true",
+     "line": 3
+    }
+   ],
+   "requires": [
+    {
+     "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+     "line": 10,
+     "target": "çözülemedi",
+     "resolved": false,
+     "note": "çözülemedi"
+    }
+   ],
+   "events": [
+    "Connect",
+    "Triggered"
+   ],
+   "loops": 0,
+   "infinite_loops": 0,
+   "per_frame": [],
+   "connects": [
+    "ProximityPrompt.Triggered"
+   ],
+   "deprecated": [
+    {
+     "label": "wait()",
+     "count": 6
+    }
+   ],
+   "suspicious": [],
+   "checks": [
+    "Character"
+   ],
+   "ops": [],
+   "assets": []
+  },
+  {
+   "path": "Workspace/SM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "class": "Script",
+   "lines": 75,
+   "status": "ok",
+   "status_note": "",
+   "role": "Etkileşim / prompt (sunucu)",
+   "comment": "",
+   "first": "local frame = script.Parent",
+   "services": [
+    "TweenService"
+   ],
+   "deps": [
+    "Açık",
+    "Kapalı",
+    "KıyafetModule",
+    "ProximityPrompt"
+   ],
+   "functions": [],
+   "constants": [
+    {
+     "name": "debounce",
+     "value": "true",
+     "line": 3
+    }
+   ],
+   "requires": [
+    {
+     "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+     "line": 10,
+     "target": "çözülemedi",
+     "resolved": false,
+     "note": "çözülemedi"
+    }
+   ],
+   "events": [
+    "Connect",
+    "Triggered"
+   ],
+   "loops": 0,
+   "infinite_loops": 0,
+   "per_frame": [],
+   "connects": [
+    "ProximityPrompt.Triggered"
+   ],
+   "deprecated": [
+    {
+     "label": "wait()",
+     "count": 6
+    }
+   ],
+   "suspicious": [],
+   "checks": [
+    "Character"
+   ],
+   "ops": [],
+   "assets": []
+  },
+  {
+   "path": "Workspace/SM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "class": "Script",
+   "lines": 72,
+   "status": "ok",
+   "status_note": "",
+   "role": "Etkileşim / prompt (sunucu)",
+   "comment": "",
+   "first": "local frame = script.Parent",
+   "services": [
+    "TweenService"
+   ],
+   "deps": [
+    "Açık",
+    "Kapalı",
+    "KıyafetModule",
+    "ProximityPrompt"
+   ],
+   "functions": [],
+   "constants": [
+    {
+     "name": "debounce",
+     "value": "true",
+     "line": 3
+    }
+   ],
+   "requires": [
+    {
+     "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+     "line": 10,
+     "target": "çözülemedi",
+     "resolved": false,
+     "note": "çözülemedi"
+    }
+   ],
+   "events": [
+    "Connect",
+    "Triggered"
+   ],
+   "loops": 0,
+   "infinite_loops": 0,
+   "per_frame": [],
+   "connects": [
+    "ProximityPrompt.Triggered"
+   ],
+   "deprecated": [
+    {
+     "label": "wait()",
+     "count": 6
+    }
+   ],
+   "suspicious": [],
+   "checks": [
+    "Character"
+   ],
+   "ops": [],
+   "assets": []
+  }
+ ],
+ "remotes": [],
+ "joints": [
+  {
+   "class": "Weld",
+   "path": "Workspace/DB HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Circle.004 (1)",
+   "name": "Meshes/Cap_Circle.004 (1)",
+   "part0": "Workspace/DB HR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DB HR/KÄ±yafet/Kask/Meshes/Cap_Circle.004 (1)",
+   "enabled": "true",
+   "group": "DB HR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DB HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane (1)",
+   "name": "Meshes/Cap_Plane (1)",
+   "part0": "Workspace/DB HR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DB HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)",
+   "enabled": "true",
+   "group": "DB HR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DB HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.001 (1)",
+   "name": "Meshes/Cap_Plane.001 (1)",
+   "part0": "Workspace/DB HR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DB HR/KÄ±yafet/Kask/Meshes/Cap_Plane.001 (1)",
+   "enabled": "true",
+   "group": "DB HR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DB HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.002 (1)",
+   "name": "Meshes/Cap_Plane.002 (1)",
+   "part0": "Workspace/DB HR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DB HR/KÄ±yafet/Kask/Meshes/Cap_Plane.002 (1)",
+   "enabled": "true",
+   "group": "DB HR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DB HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.005 (1)",
+   "name": "Meshes/Cap_Plane.005 (1)",
+   "part0": "Workspace/DB HR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DB HR/KÄ±yafet/Kask/Meshes/Cap_Plane.005 (1)",
+   "enabled": "true",
+   "group": "DB HR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DB HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.006",
+   "name": "Meshes/Cap_Plane.006",
+   "part0": "Workspace/DB HR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DB HR/KÄ±yafet/Kask/Meshes/Cap_Plane.006",
+   "enabled": "true",
+   "group": "DB HR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/Model/DB MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Circle.004 (1)",
+   "name": "Meshes/Cap_Circle.004 (1)",
+   "part0": "Workspace/Model/DB MR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/Model/DB MR/KÄ±yafet/Kask/Meshes/Cap_Circle.004 (1)",
+   "enabled": "true",
+   "group": "Model"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/Model/DB MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane (1)",
+   "name": "Meshes/Cap_Plane (1)",
+   "part0": "Workspace/Model/DB MR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/Model/DB MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)",
+   "enabled": "true",
+   "group": "Model"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/Model/DB MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.001 (1)",
+   "name": "Meshes/Cap_Plane.001 (1)",
+   "part0": "Workspace/Model/DB MR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/Model/DB MR/KÄ±yafet/Kask/Meshes/Cap_Plane.001 (1)",
+   "enabled": "true",
+   "group": "Model"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/Model/DB MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.002 (1)",
+   "name": "Meshes/Cap_Plane.002 (1)",
+   "part0": "Workspace/Model/DB MR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/Model/DB MR/KÄ±yafet/Kask/Meshes/Cap_Plane.002 (1)",
+   "enabled": "true",
+   "group": "Model"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/Model/DB MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.005 (1)",
+   "name": "Meshes/Cap_Plane.005 (1)",
+   "part0": "Workspace/Model/DB MR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/Model/DB MR/KÄ±yafet/Kask/Meshes/Cap_Plane.005 (1)",
+   "enabled": "true",
+   "group": "Model"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/Model/DB MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.006",
+   "name": "Meshes/Cap_Plane.006",
+   "part0": "Workspace/Model/DB MR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/Model/DB MR/KÄ±yafet/Kask/Meshes/Cap_Plane.006",
+   "enabled": "true",
+   "group": "Model"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DB LR/KÄ±yafet/Kask/Middle/Meshes/Cap_Circle.004 (1)",
+   "name": "Meshes/Cap_Circle.004 (1)",
+   "part0": "Workspace/DB LR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DB LR/KÄ±yafet/Kask/Meshes/Cap_Circle.004 (1)",
+   "enabled": "true",
+   "group": "DB LR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DB LR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane (1)",
+   "name": "Meshes/Cap_Plane (1)",
+   "part0": "Workspace/DB LR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DB LR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)",
+   "enabled": "true",
+   "group": "DB LR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DB LR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.001 (1)",
+   "name": "Meshes/Cap_Plane.001 (1)",
+   "part0": "Workspace/DB LR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DB LR/KÄ±yafet/Kask/Meshes/Cap_Plane.001 (1)",
+   "enabled": "true",
+   "group": "DB LR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DB LR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.002 (1)",
+   "name": "Meshes/Cap_Plane.002 (1)",
+   "part0": "Workspace/DB LR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DB LR/KÄ±yafet/Kask/Meshes/Cap_Plane.002 (1)",
+   "enabled": "true",
+   "group": "DB LR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DB LR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.005 (1)",
+   "name": "Meshes/Cap_Plane.005 (1)",
+   "part0": "Workspace/DB LR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DB LR/KÄ±yafet/Kask/Meshes/Cap_Plane.005 (1)",
+   "enabled": "true",
+   "group": "DB LR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DB LR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.006",
+   "name": "Meshes/Cap_Plane.006",
+   "part0": "Workspace/DB LR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DB LR/KÄ±yafet/Kask/Meshes/Cap_Plane.006",
+   "enabled": "true",
+   "group": "DB LR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/SM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Circle.004 (1)",
+   "name": "Meshes/Cap_Circle.004 (1)",
+   "part0": "Workspace/SM MR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/SM MR/KÄ±yafet/Kask/Meshes/Cap_Circle.004 (1)",
+   "enabled": "true",
+   "group": "SM MR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/SM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane (1)",
+   "name": "Meshes/Cap_Plane (1)",
+   "part0": "Workspace/SM MR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/SM MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)",
+   "enabled": "true",
+   "group": "SM MR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/SM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.001 (1)",
+   "name": "Meshes/Cap_Plane.001 (1)",
+   "part0": "Workspace/SM MR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/SM MR/KÄ±yafet/Kask/Meshes/Cap_Plane.001 (1)",
+   "enabled": "true",
+   "group": "SM MR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/SM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.002 (1)",
+   "name": "Meshes/Cap_Plane.002 (1)",
+   "part0": "Workspace/SM MR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/SM MR/KÄ±yafet/Kask/Meshes/Cap_Plane.002 (1)",
+   "enabled": "true",
+   "group": "SM MR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/SM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.006",
+   "name": "Meshes/Cap_Plane.006",
+   "part0": "Workspace/SM MR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/SM MR/KÄ±yafet/Kask/Meshes/Cap_Plane.006",
+   "enabled": "true",
+   "group": "SM MR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/SM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.005 (1)",
+   "name": "Meshes/Cap_Plane.005 (1)",
+   "part0": "Workspace/SM MR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/SM MR/KÄ±yafet/Kask/Meshes/Cap_Plane.005 (1)",
+   "enabled": "true",
+   "group": "SM MR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/SM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Circle.004 (1)",
+   "name": "Meshes/Cap_Circle.004 (1)",
+   "part0": "Workspace/SM HR & HC/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/SM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Circle.004 (1)",
+   "enabled": "true",
+   "group": "SM HR & HC"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/SM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane (1)",
+   "name": "Meshes/Cap_Plane (1)",
+   "part0": "Workspace/SM HR & HC/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/SM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane (1)",
+   "enabled": "true",
+   "group": "SM HR & HC"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/SM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.001 (1)",
+   "name": "Meshes/Cap_Plane.001 (1)",
+   "part0": "Workspace/SM HR & HC/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/SM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane.001 (1)",
+   "enabled": "true",
+   "group": "SM HR & HC"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/SM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.002 (1)",
+   "name": "Meshes/Cap_Plane.002 (1)",
+   "part0": "Workspace/SM HR & HC/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/SM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane.002 (1)",
+   "enabled": "true",
+   "group": "SM HR & HC"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/SM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.005 (1)",
+   "name": "Meshes/Cap_Plane.005 (1)",
+   "part0": "Workspace/SM HR & HC/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/SM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane.005 (1)",
+   "enabled": "true",
+   "group": "SM HR & HC"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/SM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.006",
+   "name": "Meshes/Cap_Plane.006",
+   "part0": "Workspace/SM HR & HC/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/SM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane.006",
+   "enabled": "true",
+   "group": "SM HR & HC"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/GM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Circle.004 (1)",
+   "name": "Meshes/Cap_Circle.004 (1)",
+   "part0": "Workspace/GM HR & HC/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/GM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Circle.004 (1)",
+   "enabled": "true",
+   "group": "GM HR & HC"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/GM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane (1)",
+   "name": "Meshes/Cap_Plane (1)",
+   "part0": "Workspace/GM HR & HC/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/GM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane (1)",
+   "enabled": "true",
+   "group": "GM HR & HC"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/GM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.001 (1)",
+   "name": "Meshes/Cap_Plane.001 (1)",
+   "part0": "Workspace/GM HR & HC/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/GM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane.001 (1)",
+   "enabled": "true",
+   "group": "GM HR & HC"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/GM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.002 (1)",
+   "name": "Meshes/Cap_Plane.002 (1)",
+   "part0": "Workspace/GM HR & HC/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/GM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane.002 (1)",
+   "enabled": "true",
+   "group": "GM HR & HC"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/GM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.005 (1)",
+   "name": "Meshes/Cap_Plane.005 (1)",
+   "part0": "Workspace/GM HR & HC/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/GM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane.005 (1)",
+   "enabled": "true",
+   "group": "GM HR & HC"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/GM HR & HC/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.006",
+   "name": "Meshes/Cap_Plane.006",
+   "part0": "Workspace/GM HR & HC/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/GM HR & HC/KÄ±yafet/Kask/Meshes/Cap_Plane.006",
+   "enabled": "true",
+   "group": "GM HR & HC"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/GM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Circle.004 (1)",
+   "name": "Meshes/Cap_Circle.004 (1)",
+   "part0": "Workspace/GM MR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/GM MR/KÄ±yafet/Kask/Meshes/Cap_Circle.004 (1)",
+   "enabled": "true",
+   "group": "GM MR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/GM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane (1)",
+   "name": "Meshes/Cap_Plane (1)",
+   "part0": "Workspace/GM MR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/GM MR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)",
+   "enabled": "true",
+   "group": "GM MR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/GM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.001 (1)",
+   "name": "Meshes/Cap_Plane.001 (1)",
+   "part0": "Workspace/GM MR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/GM MR/KÄ±yafet/Kask/Meshes/Cap_Plane.001 (1)",
+   "enabled": "true",
+   "group": "GM MR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/GM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.002 (1)",
+   "name": "Meshes/Cap_Plane.002 (1)",
+   "part0": "Workspace/GM MR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/GM MR/KÄ±yafet/Kask/Meshes/Cap_Plane.002 (1)",
+   "enabled": "true",
+   "group": "GM MR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/GM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.005 (1)",
+   "name": "Meshes/Cap_Plane.005 (1)",
+   "part0": "Workspace/GM MR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/GM MR/KÄ±yafet/Kask/Meshes/Cap_Plane.005 (1)",
+   "enabled": "true",
+   "group": "GM MR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/GM MR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.006",
+   "name": "Meshes/Cap_Plane.006",
+   "part0": "Workspace/GM MR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/GM MR/KÄ±yafet/Kask/Meshes/Cap_Plane.006",
+   "enabled": "true",
+   "group": "GM MR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Circle.004 (1)",
+   "name": "Meshes/Cap_Circle.004 (1)",
+   "part0": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Circle.004 (1)",
+   "enabled": "true",
+   "group": "DENETÄ°M HR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane (1)",
+   "name": "Meshes/Cap_Plane (1)",
+   "part0": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)",
+   "enabled": "true",
+   "group": "DENETÄ°M HR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.001 (1)",
+   "name": "Meshes/Cap_Plane.001 (1)",
+   "part0": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane.001 (1)",
+   "enabled": "true",
+   "group": "DENETÄ°M HR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.002 (1)",
+   "name": "Meshes/Cap_Plane.002 (1)",
+   "part0": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane.002 (1)",
+   "enabled": "true",
+   "group": "DENETÄ°M HR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.005 (1)",
+   "name": "Meshes/Cap_Plane.005 (1)",
+   "part0": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane.005 (1)",
+   "enabled": "true",
+   "group": "DENETÄ°M HR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.006",
+   "name": "Meshes/Cap_Plane.006",
+   "part0": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane.006",
+   "enabled": "true",
+   "group": "DENETÄ°M HR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane (1)",
+   "name": "Meshes/Cap_Plane (1)",
+   "part0": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane (1)",
+   "enabled": "true",
+   "group": "DENETÄ°M HR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.006",
+   "name": "Meshes/Cap_Plane.006",
+   "part0": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane.006",
+   "enabled": "true",
+   "group": "DENETÄ°M HR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.005 (1)",
+   "name": "Meshes/Cap_Plane.005 (1)",
+   "part0": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane.005 (1)",
+   "enabled": "true",
+   "group": "DENETÄ°M HR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.001 (1)",
+   "name": "Meshes/Cap_Plane.001 (1)",
+   "part0": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane.001 (1)",
+   "enabled": "true",
+   "group": "DENETÄ°M HR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Circle.004 (1)",
+   "name": "Meshes/Cap_Circle.004 (1)",
+   "part0": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Circle.004 (1)",
+   "enabled": "true",
+   "group": "DENETÄ°M HR"
+  },
+  {
+   "class": "Weld",
+   "path": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle/Meshes/Cap_Plane.002 (1)",
+   "name": "Meshes/Cap_Plane.002 (1)",
+   "part0": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Middle",
+   "part1": "Workspace/DENETÄ°M HR/KÄ±yafet/Kask/Meshes/Cap_Plane.002 (1)",
+   "enabled": "true",
+   "group": "DENETÄ°M HR"
+  }
+ ],
+ "gui": [
+  {
+   "class": "BillboardGui",
+   "path": "Workspace/DB HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate",
+   "name": "Nameplate",
+   "group": "DB HR",
+   "descendants": 3,
+   "buttons": [],
+   "labels": [
+    "DB HR"
+   ],
+   "scripts": [],
+   "related_scripts": [],
+   "enabled": "true"
+  },
+  {
+   "class": "BillboardGui",
+   "path": "Workspace/Model/DB MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate",
+   "name": "Nameplate",
+   "group": "Model",
+   "descendants": 3,
+   "buttons": [],
+   "labels": [
+    "DB MR"
+   ],
+   "scripts": [],
+   "related_scripts": [],
+   "enabled": "true"
+  },
+  {
+   "class": "BillboardGui",
+   "path": "Workspace/DB LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate",
+   "name": "Nameplate",
+   "group": "DB LR",
+   "descendants": 3,
+   "buttons": [],
+   "labels": [
+    "DB LR"
+   ],
+   "scripts": [],
+   "related_scripts": [],
+   "enabled": "true"
+  },
+  {
+   "class": "BillboardGui",
+   "path": "Workspace/SM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate",
+   "name": "Nameplate",
+   "group": "SM LR",
+   "descendants": 3,
+   "buttons": [],
+   "labels": [
+    "SM LR"
+   ],
+   "scripts": [],
+   "related_scripts": [],
+   "enabled": "true"
+  },
+  {
+   "class": "SurfaceGui",
+   "path": "Workspace/SM LR/KÄ±yafet/Kol/Part/SurfaceGui",
+   "name": "SurfaceGui",
+   "group": "SM LR",
+   "descendants": 2,
+   "buttons": [],
+   "labels": [
+    "Kabin GÃ¶revlisi"
+   ],
+   "scripts": [],
+   "related_scripts": [],
+   "enabled": "true"
+  },
+  {
+   "class": "SurfaceGui",
+   "path": "Workspace/SM LR/KÄ±yafet/Kol/Part/SurfaceGui",
+   "name": "SurfaceGui",
+   "group": "SM LR",
+   "descendants": 2,
+   "buttons": [],
+   "labels": [
+    "NO:59"
+   ],
+   "scripts": [],
+   "related_scripts": [],
+   "enabled": "true"
+  },
+  {
+   "class": "BillboardGui",
+   "path": "Workspace/SM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate",
+   "name": "Nameplate",
+   "group": "SM MR",
+   "descendants": 3,
+   "buttons": [],
+   "labels": [
+    "SM MR"
+   ],
+   "scripts": [],
+   "related_scripts": [],
+   "enabled": "true"
+  },
+  {
+   "class": "BillboardGui",
+   "path": "Workspace/SM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate",
+   "name": "Nameplate",
+   "group": "SM HR & HC",
+   "descendants": 3,
+   "buttons": [],
+   "labels": [
+    "SM HR"
+   ],
+   "scripts": [],
+   "related_scripts": [],
+   "enabled": "true"
+  },
+  {
+   "class": "BillboardGui",
+   "path": "Workspace/GM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate",
+   "name": "Nameplate",
+   "group": "GM HR & HC",
+   "descendants": 3,
+   "buttons": [],
+   "labels": [
+    "GM HR & HC"
+   ],
+   "scripts": [],
+   "related_scripts": [],
+   "enabled": "true"
+  },
+  {
+   "class": "BillboardGui",
+   "path": "Workspace/GM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate",
+   "name": "Nameplate",
+   "group": "GM MR",
+   "descendants": 3,
+   "buttons": [],
+   "labels": [
+    "GM MR"
+   ],
+   "scripts": [],
+   "related_scripts": [],
+   "enabled": "true"
+  },
+  {
+   "class": "BillboardGui",
+   "path": "Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate",
+   "name": "Nameplate",
+   "group": "GM LR",
+   "descendants": 3,
+   "buttons": [],
+   "labels": [
+    "GM LR"
+   ],
+   "scripts": [],
+   "related_scripts": [],
+   "enabled": "true"
+  },
+  {
+   "class": "BillboardGui",
+   "path": "Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate",
+   "name": "Nameplate",
+   "group": "DENETÄ°M HR",
+   "descendants": 3,
+   "buttons": [],
+   "labels": [
+    "DENETÄ°M LR MR"
+   ],
+   "scripts": [],
+   "related_scripts": [],
+   "enabled": "true"
+  },
+  {
+   "class": "BillboardGui",
+   "path": "Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate",
+   "name": "Nameplate",
+   "group": "DENETÄ°M HR",
+   "descendants": 3,
+   "buttons": [],
+   "labels": [
+    "DENETÄ°M HR"
+   ],
+   "scripts": [],
+   "related_scripts": [],
+   "enabled": "true"
+  },
+  {
+   "class": "BillboardGui",
+   "path": "Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/Nameplate",
+   "name": "Nameplate",
+   "group": "GM LR",
+   "descendants": 3,
+   "buttons": [],
+   "labels": [
+    "GM LR"
+   ],
+   "scripts": [],
+   "related_scripts": [],
+   "enabled": "true"
+  }
+ ],
+ "require_edges": [
+  {
+   "from": "Workspace/DB HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "from_class": "Script",
+   "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+   "line": 10,
+   "target": "çözülemedi",
+   "resolved": false,
+   "note": "çözülemedi"
+  },
+  {
+   "from": "Workspace/DB LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "from_class": "Script",
+   "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+   "line": 10,
+   "target": "çözülemedi",
+   "resolved": false,
+   "note": "çözülemedi"
+  },
+  {
+   "from": "Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "from_class": "Script",
+   "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+   "line": 10,
+   "target": "çözülemedi",
+   "resolved": false,
+   "note": "çözülemedi"
+  },
+  {
+   "from": "Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "from_class": "Script",
+   "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+   "line": 10,
+   "target": "çözülemedi",
+   "resolved": false,
+   "note": "çözülemedi"
+  },
+  {
+   "from": "Workspace/GM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "from_class": "Script",
+   "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+   "line": 10,
+   "target": "çözülemedi",
+   "resolved": false,
+   "note": "çözülemedi"
+  },
+  {
+   "from": "Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "from_class": "Script",
+   "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+   "line": 10,
+   "target": "çözülemedi",
+   "resolved": false,
+   "note": "çözülemedi"
+  },
+  {
+   "from": "Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "from_class": "Script",
+   "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+   "line": 10,
+   "target": "çözülemedi",
+   "resolved": false,
+   "note": "çözülemedi"
+  },
+  {
+   "from": "Workspace/GM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "from_class": "Script",
+   "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+   "line": 10,
+   "target": "çözülemedi",
+   "resolved": false,
+   "note": "çözülemedi"
+  },
+  {
+   "from": "Workspace/Model/DB MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "from_class": "Script",
+   "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+   "line": 10,
+   "target": "çözülemedi",
+   "resolved": false,
+   "note": "çözülemedi"
+  },
+  {
+   "from": "Workspace/SM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "from_class": "Script",
+   "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+   "line": 10,
+   "target": "çözülemedi",
+   "resolved": false,
+   "note": "çözülemedi"
+  },
+  {
+   "from": "Workspace/SM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "from_class": "Script",
+   "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+   "line": 10,
+   "target": "çözülemedi",
+   "resolved": false,
+   "note": "çözülemedi"
+  },
+  {
+   "from": "Workspace/SM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+   "from_class": "Script",
+   "expr": "game.ServerScriptService.Config:WaitForChild(\"KıyafetModule\")",
+   "line": 10,
+   "target": "çözülemedi",
+   "resolved": false,
+   "note": "çözülemedi"
+  }
+ ],
+ "dependency_hotspots": [
+  {
+   "name": "Açık",
+   "script_count": 10,
+   "node_count": 0,
+   "first_path": "",
+   "scripts": [
+    "Workspace/DB HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/DB LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/GM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/GM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/Model/DB MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/SM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/SM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/SM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti"
+   ]
+  },
+  {
+   "name": "Kapalı",
+   "script_count": 10,
+   "node_count": 0,
+   "first_path": "",
+   "scripts": [
+    "Workspace/DB HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/DB LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/GM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/GM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/Model/DB MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/SM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/SM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/SM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti"
+   ]
+  },
+  {
+   "name": "KıyafetModule",
+   "script_count": 10,
+   "node_count": 0,
+   "first_path": "",
+   "scripts": [
+    "Workspace/DB HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/DB LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/GM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/GM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/Model/DB MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/SM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/SM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/SM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti"
+   ]
+  },
+  {
+   "name": "ProximityPrompt",
+   "script_count": 10,
+   "node_count": 12,
+   "first_path": "Workspace/DB HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/ProximityPrompt",
+   "scripts": [
+    "Workspace/DB HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/DB LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/GM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/GM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/Model/DB MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/SM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/SM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/SM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti"
+   ]
+  }
+ ],
+ "copied_scripts": [
+  {
+   "lines": 78,
+   "paths": [
+    "Workspace/GM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/GM LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/GM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti"
+   ],
+   "classes": [
+    "Script"
+   ]
+  },
+  {
+   "lines": 72,
+   "paths": [
+    "Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/DENETÄ°M HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/SM HR & HC/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/SM MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti"
+   ],
+   "classes": [
+    "Script"
+   ]
+  },
+  {
+   "lines": 69,
+   "paths": [
+    "Workspace/DB HR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/DB LR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti",
+    "Workspace/Model/DB MR/KÄ±yafet DolabÄ±/Folder/KapÄ±/KapÄ± Scripti"
+   ],
+   "classes": [
+    "Script"
+   ]
+  }
+ ],
+ "settings": [],
+ "runtime_remotes": [],
+ "warnings": [
+  "Aynı isimli Workspace grupları var (kopya/tekrar): GM LR ×2, DENETÄ°M HR ×2",
+  "Statik analiz: çalışma zamanı davranışı, fizik hissi ve gerçek güvenlik Studio testi olmadan kanıtlanamaz."
+ ]
+}

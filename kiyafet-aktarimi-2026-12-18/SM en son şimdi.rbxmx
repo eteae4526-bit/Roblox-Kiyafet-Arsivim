@@ -4155,7 +4155,14 @@ prompt.Triggered:Connect(function(player)
     local teamFlag = frame:FindFirstChild("TakımDurumu")
     if teamFlag and teamFlag.Value == true then
         local teamColor = teamFlag:FindFirstChild("TakımRengi")
-        if not teamColor or player.TeamColor ~= teamColor.Value then return end
+        if not teamColor then
+            warn("[Kıyafet Dolabı] TakımRengi değeri bulunamadı: " .. frame:GetFullName())
+            return
+        end
+        if player.TeamColor ~= teamColor.Value then
+            warn("[Kıyafet Dolabı] " .. player.Name .. " için gereken takım rengi: " .. tostring(teamColor.Value))
+            return
+        end
     end
 
     debounce = true
@@ -8900,7 +8907,14 @@ prompt.Triggered:Connect(function(player)
     local teamFlag = frame:FindFirstChild("TakımDurumu")
     if teamFlag and teamFlag.Value == true then
         local teamColor = teamFlag:FindFirstChild("TakımRengi")
-        if not teamColor or player.TeamColor ~= teamColor.Value then return end
+        if not teamColor then
+            warn("[Kıyafet Dolabı] TakımRengi değeri bulunamadı: " .. frame:GetFullName())
+            return
+        end
+        if player.TeamColor ~= teamColor.Value then
+            warn("[Kıyafet Dolabı] " .. player.Name .. " için gereken takım rengi: " .. tostring(teamColor.Value))
+            return
+        end
     end
 
     debounce = true
@@ -13645,7 +13659,14 @@ prompt.Triggered:Connect(function(player)
     local teamFlag = frame:FindFirstChild("TakımDurumu")
     if teamFlag and teamFlag.Value == true then
         local teamColor = teamFlag:FindFirstChild("TakımRengi")
-        if not teamColor or player.TeamColor ~= teamColor.Value then return end
+        if not teamColor then
+            warn("[Kıyafet Dolabı] TakımRengi değeri bulunamadı: " .. frame:GetFullName())
+            return
+        end
+        if player.TeamColor ~= teamColor.Value then
+            warn("[Kıyafet Dolabı] " .. player.Name .. " için gereken takım rengi: " .. tostring(teamColor.Value))
+            return
+        end
     end
 
     debounce = true
@@ -15030,7 +15051,14 @@ prompt.Triggered:Connect(function(player)
     local teamFlag = frame:FindFirstChild("TakımDurumu")
     if teamFlag and teamFlag.Value == true then
         local teamColor = teamFlag:FindFirstChild("TakımRengi")
-        if not teamColor or player.TeamColor ~= teamColor.Value then return end
+        if not teamColor then
+            warn("[Kıyafet Dolabı] TakımRengi değeri bulunamadı: " .. frame:GetFullName())
+            return
+        end
+        if player.TeamColor ~= teamColor.Value then
+            warn("[Kıyafet Dolabı] " .. player.Name .. " için gereken takım rengi: " .. tostring(teamColor.Value))
+            return
+        end
     end
 
     debounce = true
@@ -19832,7 +19860,14 @@ prompt.Triggered:Connect(function(player)
     local teamFlag = frame:FindFirstChild("TakımDurumu")
     if teamFlag and teamFlag.Value == true then
         local teamColor = teamFlag:FindFirstChild("TakımRengi")
-        if not teamColor or player.TeamColor ~= teamColor.Value then return end
+        if not teamColor then
+            warn("[Kıyafet Dolabı] TakımRengi değeri bulunamadı: " .. frame:GetFullName())
+            return
+        end
+        if player.TeamColor ~= teamColor.Value then
+            warn("[Kıyafet Dolabı] " .. player.Name .. " için gereken takım rengi: " .. tostring(teamColor.Value))
+            return
+        end
     end
 
     debounce = true
@@ -30330,7 +30365,14 @@ prompt.Triggered:Connect(function(player)
     local teamFlag = frame:FindFirstChild("TakımDurumu")
     if teamFlag and teamFlag.Value == true then
         local teamColor = teamFlag:FindFirstChild("TakımRengi")
-        if not teamColor or player.TeamColor ~= teamColor.Value then return end
+        if not teamColor then
+            warn("[Kıyafet Dolabı] TakımRengi değeri bulunamadı: " .. frame:GetFullName())
+            return
+        end
+        if player.TeamColor ~= teamColor.Value then
+            warn("[Kıyafet Dolabı] " .. player.Name .. " için gereken takım rengi: " .. tostring(teamColor.Value))
+            return
+        end
     end
 
     debounce = true
@@ -35514,7 +35556,14 @@ prompt.Triggered:Connect(function(player)
     local teamFlag = frame:FindFirstChild("TakımDurumu")
     if teamFlag and teamFlag.Value == true then
         local teamColor = teamFlag:FindFirstChild("TakımRengi")
-        if not teamColor or player.TeamColor ~= teamColor.Value then return end
+        if not teamColor then
+            warn("[Kıyafet Dolabı] TakımRengi değeri bulunamadı: " .. frame:GetFullName())
+            return
+        end
+        if player.TeamColor ~= teamColor.Value then
+            warn("[Kıyafet Dolabı] " .. player.Name .. " için gereken takım rengi: " .. tostring(teamColor.Value))
+            return
+        end
     end
 
     debounce = true
@@ -40698,7 +40747,14 @@ prompt.Triggered:Connect(function(player)
     local teamFlag = frame:FindFirstChild("TakımDurumu")
     if teamFlag and teamFlag.Value == true then
         local teamColor = teamFlag:FindFirstChild("TakımRengi")
-        if not teamColor or player.TeamColor ~= teamColor.Value then return end
+        if not teamColor then
+            warn("[Kıyafet Dolabı] TakımRengi değeri bulunamadı: " .. frame:GetFullName())
+            return
+        end
+        if player.TeamColor ~= teamColor.Value then
+            warn("[Kıyafet Dolabı] " .. player.Name .. " için gereken takım rengi: " .. tostring(teamColor.Value))
+            return
+        end
     end
 
     debounce = true
@@ -47779,7 +47835,14 @@ prompt.Triggered:Connect(function(player)
     local teamFlag = frame:FindFirstChild("TakımDurumu")
     if teamFlag and teamFlag.Value == true then
         local teamColor = teamFlag:FindFirstChild("TakımRengi")
-        if not teamColor or player.TeamColor ~= teamColor.Value then return end
+        if not teamColor then
+            warn("[Kıyafet Dolabı] TakımRengi değeri bulunamadı: " .. frame:GetFullName())
+            return
+        end
+        if player.TeamColor ~= teamColor.Value then
+            warn("[Kıyafet Dolabı] " .. player.Name .. " için gereken takım rengi: " .. tostring(teamColor.Value))
+            return
+        end
     end
 
     debounce = true
@@ -49164,7 +49227,14 @@ prompt.Triggered:Connect(function(player)
     local teamFlag = frame:FindFirstChild("TakımDurumu")
     if teamFlag and teamFlag.Value == true then
         local teamColor = teamFlag:FindFirstChild("TakımRengi")
-        if not teamColor or player.TeamColor ~= teamColor.Value then return end
+        if not teamColor then
+            warn("[Kıyafet Dolabı] TakımRengi değeri bulunamadı: " .. frame:GetFullName())
+            return
+        end
+        if player.TeamColor ~= teamColor.Value then
+            warn("[Kıyafet Dolabı] " .. player.Name .. " için gereken takım rengi: " .. tostring(teamColor.Value))
+            return
+        end
     end
 
     debounce = true
@@ -53966,7 +54036,14 @@ prompt.Triggered:Connect(function(player)
     local teamFlag = frame:FindFirstChild("TakımDurumu")
     if teamFlag and teamFlag.Value == true then
         local teamColor = teamFlag:FindFirstChild("TakımRengi")
-        if not teamColor or player.TeamColor ~= teamColor.Value then return end
+        if not teamColor then
+            warn("[Kıyafet Dolabı] TakımRengi değeri bulunamadı: " .. frame:GetFullName())
+            return
+        end
+        if player.TeamColor ~= teamColor.Value then
+            warn("[Kıyafet Dolabı] " .. player.Name .. " için gereken takım rengi: " .. tostring(teamColor.Value))
+            return
+        end
     end
 
     debounce = true
@@ -58862,7 +58939,14 @@ prompt.Triggered:Connect(function(player)
     local teamFlag = frame:FindFirstChild("TakımDurumu")
     if teamFlag and teamFlag.Value == true then
         local teamColor = teamFlag:FindFirstChild("TakımRengi")
-        if not teamColor or player.TeamColor ~= teamColor.Value then return end
+        if not teamColor then
+            warn("[Kıyafet Dolabı] TakımRengi değeri bulunamadı: " .. frame:GetFullName())
+            return
+        end
+        if player.TeamColor ~= teamColor.Value then
+            warn("[Kıyafet Dolabı] " .. player.Name .. " için gereken takım rengi: " .. tostring(teamColor.Value))
+            return
+        end
     end
 
     debounce = true

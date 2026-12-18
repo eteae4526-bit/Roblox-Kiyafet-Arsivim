@@ -3947,8 +3947,17 @@
                 </BinaryString>
                 <string name="Source">local frame = script.Parent
 local doorFolder = frame.Parent
-local groupModel = frame.Parent.Parent.Parent.Parent
-local outfit = groupModel:WaitForChild("Kıyafet")
+
+-- Find the wardrobe by its real hierarchy:
+-- GroupModel / Kıyafet Dolabı / Folder / Kapı / Kapı Scripti
+local cabinetModel = script:FindFirstAncestor("Kıyafet Dolabı")
+assert(cabinetModel, "[Kıyafet Dolabı] Script, Kıyafet Dolabı modelinin altında değil.")
+
+local groupModel = cabinetModel.Parent
+assert(groupModel and groupModel:IsA("Model"), "[Kıyafet Dolabı] Birlik modeli bulunamadı.")
+
+local outfit = groupModel:WaitForChild("Kıyafet", 10)
+assert(outfit and outfit:IsA("Model"), "[Kıyafet Dolabı] " .. groupModel.Name .. " içinde Kıyafet modeli bulunamadı.")
 
 local prompt = frame:WaitForChild("ProximityPrompt")
 local closedDoor = doorFolder:WaitForChild("Kapalı")
@@ -8683,8 +8692,17 @@ end)
                 </BinaryString>
                 <string name="Source">local frame = script.Parent
 local doorFolder = frame.Parent
-local groupModel = frame.Parent.Parent.Parent.Parent
-local outfit = groupModel:WaitForChild("Kıyafet")
+
+-- Find the wardrobe by its real hierarchy:
+-- GroupModel / Kıyafet Dolabı / Folder / Kapı / Kapı Scripti
+local cabinetModel = script:FindFirstAncestor("Kıyafet Dolabı")
+assert(cabinetModel, "[Kıyafet Dolabı] Script, Kıyafet Dolabı modelinin altında değil.")
+
+local groupModel = cabinetModel.Parent
+assert(groupModel and groupModel:IsA("Model"), "[Kıyafet Dolabı] Birlik modeli bulunamadı.")
+
+local outfit = groupModel:WaitForChild("Kıyafet", 10)
+assert(outfit and outfit:IsA("Model"), "[Kıyafet Dolabı] " .. groupModel.Name .. " içinde Kıyafet modeli bulunamadı.")
 
 local prompt = frame:WaitForChild("ProximityPrompt")
 local closedDoor = doorFolder:WaitForChild("Kapalı")
@@ -13419,8 +13437,17 @@ end)
                   </BinaryString>
                   <string name="Source">local frame = script.Parent
 local doorFolder = frame.Parent
-local groupModel = frame.Parent.Parent.Parent.Parent
-local outfit = groupModel:WaitForChild("Kıyafet")
+
+-- Find the wardrobe by its real hierarchy:
+-- GroupModel / Kıyafet Dolabı / Folder / Kapı / Kapı Scripti
+local cabinetModel = script:FindFirstAncestor("Kıyafet Dolabı")
+assert(cabinetModel, "[Kıyafet Dolabı] Script, Kıyafet Dolabı modelinin altında değil.")
+
+local groupModel = cabinetModel.Parent
+assert(groupModel and groupModel:IsA("Model"), "[Kıyafet Dolabı] Birlik modeli bulunamadı.")
+
+local outfit = groupModel:WaitForChild("Kıyafet", 10)
+assert(outfit and outfit:IsA("Model"), "[Kıyafet Dolabı] " .. groupModel.Name .. " içinde Kıyafet modeli bulunamadı.")
 
 local prompt = frame:WaitForChild("ProximityPrompt")
 local closedDoor = doorFolder:WaitForChild("Kapalı")
@@ -14795,8 +14822,17 @@ end)
                 </BinaryString>
                 <string name="Source">local frame = script.Parent
 local doorFolder = frame.Parent
-local groupModel = frame.Parent.Parent.Parent.Parent
-local outfit = groupModel:WaitForChild("Kıyafet")
+
+-- Find the wardrobe by its real hierarchy:
+-- GroupModel / Kıyafet Dolabı / Folder / Kapı / Kapı Scripti
+local cabinetModel = script:FindFirstAncestor("Kıyafet Dolabı")
+assert(cabinetModel, "[Kıyafet Dolabı] Script, Kıyafet Dolabı modelinin altında değil.")
+
+local groupModel = cabinetModel.Parent
+assert(groupModel and groupModel:IsA("Model"), "[Kıyafet Dolabı] Birlik modeli bulunamadı.")
+
+local outfit = groupModel:WaitForChild("Kıyafet", 10)
+assert(outfit and outfit:IsA("Model"), "[Kıyafet Dolabı] " .. groupModel.Name .. " içinde Kıyafet modeli bulunamadı.")
 
 local prompt = frame:WaitForChild("ProximityPrompt")
 local closedDoor = doorFolder:WaitForChild("Kapalı")
@@ -19588,8 +19624,17 @@ end)
                 </BinaryString>
                 <string name="Source">local frame = script.Parent
 local doorFolder = frame.Parent
-local groupModel = frame.Parent.Parent.Parent.Parent
-local outfit = groupModel:WaitForChild("Kıyafet")
+
+-- Find the wardrobe by its real hierarchy:
+-- GroupModel / Kıyafet Dolabı / Folder / Kapı / Kapı Scripti
+local cabinetModel = script:FindFirstAncestor("Kıyafet Dolabı")
+assert(cabinetModel, "[Kıyafet Dolabı] Script, Kıyafet Dolabı modelinin altında değil.")
+
+local groupModel = cabinetModel.Parent
+assert(groupModel and groupModel:IsA("Model"), "[Kıyafet Dolabı] Birlik modeli bulunamadı.")
+
+local outfit = groupModel:WaitForChild("Kıyafet", 10)
+assert(outfit and outfit:IsA("Model"), "[Kıyafet Dolabı] " .. groupModel.Name .. " içinde Kıyafet modeli bulunamadı.")
 
 local prompt = frame:WaitForChild("ProximityPrompt")
 local closedDoor = doorFolder:WaitForChild("Kapalı")
@@ -30077,8 +30122,17 @@ end)
                 </BinaryString>
                 <string name="Source">local frame = script.Parent
 local doorFolder = frame.Parent
-local groupModel = frame.Parent.Parent.Parent.Parent
-local outfit = groupModel:WaitForChild("Kıyafet")
+
+-- Find the wardrobe by its real hierarchy:
+-- GroupModel / Kıyafet Dolabı / Folder / Kapı / Kapı Scripti
+local cabinetModel = script:FindFirstAncestor("Kıyafet Dolabı")
+assert(cabinetModel, "[Kıyafet Dolabı] Script, Kıyafet Dolabı modelinin altında değil.")
+
+local groupModel = cabinetModel.Parent
+assert(groupModel and groupModel:IsA("Model"), "[Kıyafet Dolabı] Birlik modeli bulunamadı.")
+
+local outfit = groupModel:WaitForChild("Kıyafet", 10)
+assert(outfit and outfit:IsA("Model"), "[Kıyafet Dolabı] " .. groupModel.Name .. " içinde Kıyafet modeli bulunamadı.")
 
 local prompt = frame:WaitForChild("ProximityPrompt")
 local closedDoor = doorFolder:WaitForChild("Kapalı")
@@ -35252,8 +35306,17 @@ end)
                 </BinaryString>
                 <string name="Source">local frame = script.Parent
 local doorFolder = frame.Parent
-local groupModel = frame.Parent.Parent.Parent.Parent
-local outfit = groupModel:WaitForChild("Kıyafet")
+
+-- Find the wardrobe by its real hierarchy:
+-- GroupModel / Kıyafet Dolabı / Folder / Kapı / Kapı Scripti
+local cabinetModel = script:FindFirstAncestor("Kıyafet Dolabı")
+assert(cabinetModel, "[Kıyafet Dolabı] Script, Kıyafet Dolabı modelinin altında değil.")
+
+local groupModel = cabinetModel.Parent
+assert(groupModel and groupModel:IsA("Model"), "[Kıyafet Dolabı] Birlik modeli bulunamadı.")
+
+local outfit = groupModel:WaitForChild("Kıyafet", 10)
+assert(outfit and outfit:IsA("Model"), "[Kıyafet Dolabı] " .. groupModel.Name .. " içinde Kıyafet modeli bulunamadı.")
 
 local prompt = frame:WaitForChild("ProximityPrompt")
 local closedDoor = doorFolder:WaitForChild("Kapalı")
@@ -40427,8 +40490,17 @@ end)
                 </BinaryString>
                 <string name="Source">local frame = script.Parent
 local doorFolder = frame.Parent
-local groupModel = frame.Parent.Parent.Parent.Parent
-local outfit = groupModel:WaitForChild("Kıyafet")
+
+-- Find the wardrobe by its real hierarchy:
+-- GroupModel / Kıyafet Dolabı / Folder / Kapı / Kapı Scripti
+local cabinetModel = script:FindFirstAncestor("Kıyafet Dolabı")
+assert(cabinetModel, "[Kıyafet Dolabı] Script, Kıyafet Dolabı modelinin altında değil.")
+
+local groupModel = cabinetModel.Parent
+assert(groupModel and groupModel:IsA("Model"), "[Kıyafet Dolabı] Birlik modeli bulunamadı.")
+
+local outfit = groupModel:WaitForChild("Kıyafet", 10)
+assert(outfit and outfit:IsA("Model"), "[Kıyafet Dolabı] " .. groupModel.Name .. " içinde Kıyafet modeli bulunamadı.")
 
 local prompt = frame:WaitForChild("ProximityPrompt")
 local closedDoor = doorFolder:WaitForChild("Kapalı")
@@ -47499,8 +47571,17 @@ end)
                 </BinaryString>
                 <string name="Source">local frame = script.Parent
 local doorFolder = frame.Parent
-local groupModel = frame.Parent.Parent.Parent.Parent
-local outfit = groupModel:WaitForChild("Kıyafet")
+
+-- Find the wardrobe by its real hierarchy:
+-- GroupModel / Kıyafet Dolabı / Folder / Kapı / Kapı Scripti
+local cabinetModel = script:FindFirstAncestor("Kıyafet Dolabı")
+assert(cabinetModel, "[Kıyafet Dolabı] Script, Kıyafet Dolabı modelinin altında değil.")
+
+local groupModel = cabinetModel.Parent
+assert(groupModel and groupModel:IsA("Model"), "[Kıyafet Dolabı] Birlik modeli bulunamadı.")
+
+local outfit = groupModel:WaitForChild("Kıyafet", 10)
+assert(outfit and outfit:IsA("Model"), "[Kıyafet Dolabı] " .. groupModel.Name .. " içinde Kıyafet modeli bulunamadı.")
 
 local prompt = frame:WaitForChild("ProximityPrompt")
 local closedDoor = doorFolder:WaitForChild("Kapalı")
@@ -48875,8 +48956,17 @@ end)
                 </BinaryString>
                 <string name="Source">local frame = script.Parent
 local doorFolder = frame.Parent
-local groupModel = frame.Parent.Parent.Parent.Parent
-local outfit = groupModel:WaitForChild("Kıyafet")
+
+-- Find the wardrobe by its real hierarchy:
+-- GroupModel / Kıyafet Dolabı / Folder / Kapı / Kapı Scripti
+local cabinetModel = script:FindFirstAncestor("Kıyafet Dolabı")
+assert(cabinetModel, "[Kıyafet Dolabı] Script, Kıyafet Dolabı modelinin altında değil.")
+
+local groupModel = cabinetModel.Parent
+assert(groupModel and groupModel:IsA("Model"), "[Kıyafet Dolabı] Birlik modeli bulunamadı.")
+
+local outfit = groupModel:WaitForChild("Kıyafet", 10)
+assert(outfit and outfit:IsA("Model"), "[Kıyafet Dolabı] " .. groupModel.Name .. " içinde Kıyafet modeli bulunamadı.")
 
 local prompt = frame:WaitForChild("ProximityPrompt")
 local closedDoor = doorFolder:WaitForChild("Kapalı")
@@ -53668,8 +53758,17 @@ end)
                 </BinaryString>
                 <string name="Source">local frame = script.Parent
 local doorFolder = frame.Parent
-local groupModel = frame.Parent.Parent.Parent.Parent
-local outfit = groupModel:WaitForChild("Kıyafet")
+
+-- Find the wardrobe by its real hierarchy:
+-- GroupModel / Kıyafet Dolabı / Folder / Kapı / Kapı Scripti
+local cabinetModel = script:FindFirstAncestor("Kıyafet Dolabı")
+assert(cabinetModel, "[Kıyafet Dolabı] Script, Kıyafet Dolabı modelinin altında değil.")
+
+local groupModel = cabinetModel.Parent
+assert(groupModel and groupModel:IsA("Model"), "[Kıyafet Dolabı] Birlik modeli bulunamadı.")
+
+local outfit = groupModel:WaitForChild("Kıyafet", 10)
+assert(outfit and outfit:IsA("Model"), "[Kıyafet Dolabı] " .. groupModel.Name .. " içinde Kıyafet modeli bulunamadı.")
 
 local prompt = frame:WaitForChild("ProximityPrompt")
 local closedDoor = doorFolder:WaitForChild("Kapalı")
@@ -58555,8 +58654,17 @@ end)
                 </BinaryString>
                 <string name="Source">local frame = script.Parent
 local doorFolder = frame.Parent
-local groupModel = frame.Parent.Parent.Parent.Parent
-local outfit = groupModel:WaitForChild("Kıyafet")
+
+-- Find the wardrobe by its real hierarchy:
+-- GroupModel / Kıyafet Dolabı / Folder / Kapı / Kapı Scripti
+local cabinetModel = script:FindFirstAncestor("Kıyafet Dolabı")
+assert(cabinetModel, "[Kıyafet Dolabı] Script, Kıyafet Dolabı modelinin altında değil.")
+
+local groupModel = cabinetModel.Parent
+assert(groupModel and groupModel:IsA("Model"), "[Kıyafet Dolabı] Birlik modeli bulunamadı.")
+
+local outfit = groupModel:WaitForChild("Kıyafet", 10)
+assert(outfit and outfit:IsA("Model"), "[Kıyafet Dolabı] " .. groupModel.Name .. " içinde Kıyafet modeli bulunamadı.")
 
 local prompt = frame:WaitForChild("ProximityPrompt")
 local closedDoor = doorFolder:WaitForChild("Kapalı")

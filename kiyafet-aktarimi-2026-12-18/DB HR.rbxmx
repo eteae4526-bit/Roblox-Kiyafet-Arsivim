@@ -111,7 +111,7 @@
 				<BinaryString name="AttributesSerialize"></BinaryString>
 				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
 				<bool name="DefinesCapabilities">false</bool>
-				<string name="Name">K&#196;&#177;yafet</string>
+				<string name="Name">Kıyafet</string>
 				<BinaryString name="SerializedOverrides"></BinaryString>
 				<int64 name="SourceAssetId">-1</int64>
 				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
@@ -3565,7 +3565,7 @@
 		</Item>
       <Item class="Model" referent="45">
         <Properties>
-          <string name="Name">KÄ±yafet DolabÄ±</string>
+          <string name="Name">Kıyafet Dolabı</string>
           <BinaryString name="AttributesSerialize"></BinaryString>
           <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
           <Content name="ExplorerIconContent">
@@ -3643,7 +3643,7 @@
           </Properties>
           <Item class="UnionOperation" referent="47">
             <Properties>
-              <string name="Name">ParÃ§a</string>
+              <string name="Name">Parça</string>
               <SharedString name="AeroMeshData">rxNJufX5oaagQE3qNtzJSQ==</SharedString>
               <bool name="Anchored">true</bool>
               <BinaryString name="AttributesSerialize"></BinaryString>
@@ -3786,7 +3786,7 @@
           </Item>
           <Item class="UnionOperation" referent="48">
             <Properties>
-              <string name="Name">KapÄ±</string>
+              <string name="Name">Kapı</string>
               <SharedString name="AeroMeshData">rxNJufX5oaagQE3qNtzJSQ==</SharedString>
               <bool name="Anchored">true</bool>
               <BinaryString name="AttributesSerialize"></BinaryString>
@@ -3928,7 +3928,7 @@
             </Properties>
             <Item class="Script" referent="49">
               <Properties>
-                <string name="Name">KapÄ± Scripti</string>
+                <string name="Name">Kapı Scripti</string>
                 <BinaryString name="AttributesSerialize"></BinaryString>
                 <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
                 <bool name="Disabled">false</bool>
@@ -4276,7 +4276,7 @@ end)</string>
             </Item>
             <Item class="BoolValue" referent="54">
               <Properties>
-                <string name="Name">TakÄ±mDurumu</string>
+                <string name="Name">TakımDurumu</string>
                 <BinaryString name="AttributesSerialize"></BinaryString>
                 <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
                 <bool name="DefinesCapabilities">false</bool>
@@ -4288,7 +4288,7 @@ end)</string>
               </Properties>
               <Item class="BrickColorValue" referent="55">
                 <Properties>
-                  <string name="Name">TakÄ±mRengi</string>
+                  <string name="Name">TakımRengi</string>
                   <BinaryString name="AttributesSerialize"></BinaryString>
                   <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
                   <bool name="DefinesCapabilities">false</bool>
@@ -4303,7 +4303,7 @@ end)</string>
           </Item>
           <Item class="UnionOperation" referent="56">
             <Properties>
-              <string name="Name">KapalÄ±</string>
+              <string name="Name">Kapalı</string>
               <SharedString name="AeroMeshData">rxNJufX5oaagQE3qNtzJSQ==</SharedString>
               <bool name="Anchored">true</bool>
               <BinaryString name="AttributesSerialize"></BinaryString>
@@ -4446,7 +4446,7 @@ end)</string>
           </Item>
           <Item class="UnionOperation" referent="57">
             <Properties>
-              <string name="Name">AÃ§Ä±k</string>
+              <string name="Name">Açık</string>
               <SharedString name="AeroMeshData">rxNJufX5oaagQE3qNtzJSQ==</SharedString>
               <bool name="Anchored">true</bool>
               <BinaryString name="AttributesSerialize"></BinaryString>
